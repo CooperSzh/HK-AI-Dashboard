@@ -1,146 +1,10 @@
 {
-  "generated_at": "2026-12-18T06:25:59.134426+00:00",
+  "generated_at": "2026-12-19T06:02:34.052222+00:00",
   "stats": {
-    "total": 119,
+    "total": 93,
     "sources_count": 4
   },
   "items": [
-    {
-      "id": "c16f640852d0",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "為何特朗普新一輪關稅的威脅不如以往？ - BBC",
-      "summary": "為何特朗普新一輪關稅的威脅不如以往？ BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDMU5fdGx5MUFQbFJsRU1nbmsxMUtpQW9aeW00WUlMSmk4LTR1cU5ySXVVQXZwT3cyUHRvN3ozNl9MTWF3cXJ6Y2c2eTc4UjZuM3NSZFBPZ2R5U05kTU5ZOHQ3bjE0ZTjSAWxBVV95cUxPWWdRRTZKVGFxUnBOcEJFenV4YlBfLXFEdUJ1d2poQnl1WFhZSEJOMGRVUUZvNC1oZmFCeDZmVXRFT3h5eHVoRlp1aDJZZGZJdzh4bzR4SFZPRldQUXdDbV9RQmtiWU42MDRMVGc?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "5e1c8fa2197a",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "提高關稅？川普又來了！／何溢誠 - PChome Online 新聞",
-      "summary": "提高關稅？川普又來了！／何溢誠 PChome Online 新聞",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmtsa05jVkJIZHZUbjR5eUd2MVhNdFVLSUlyUW1SOGpWYXAtTlZtYkVqcTBjc09QemkwTWdpV2RuWURFODkxeFJ0WFlFNmUtZFRtbWwyUDNWWl80Y3JuQ3JUOFlxZEx3LW5lbzMtNHZ3Qm5UMGM2NkNkV2JEMjRDb3V1dUFiLWloTzRFeFJ2X3Nlb2c?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "821ddafc533f",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "G20》關稅政策與習交鋒 川普大讚台積電投資美國 - 自由時報",
-      "summary": "G20》關稅政策與習交鋒 川普大讚台積電投資美國 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Zc0dzUGw2X2ZGUTZRQlhSY0hGNkRCcWt4Rm1ud2RGajQ1ZUhlV254c0FORnN0cnp0MmNpYVNkaXRqN0VaRk1NVVRzZFNDY2U3elBZNl9fN1FoWUdj0gFiQVVfeXFMTkZwVU1EOWtPRVI0Tm1taHhoMkZPNkdmZjVSTDd4NjdKUWg5VnB6Q2wybFBfRFNLcXBmQXR5NUJNT25INjlIM3pzTDkxODFUXy05dDVGWXFFS3hNVERicndXNWc?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "be91c2ce9bd6",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "美國關稅政策重塑銅貿易流向中國供應緊張- 新聞 - MoneyDJ",
-      "summary": "美國關稅政策重塑銅貿易流向中國供應緊張- 新聞 MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVdEaVV2VUZobkJ4ODZnOWdrNzVRRkJIb0FVcHRKQmthOVYyZzBOaGFhVkhaN1d0bDNvNnJVT0pDeVpUb21ObnJvc21FZlBDemRwOVJ0MXR3VUtXMW5uenlZbS0zbDFteEVSU3h6RTc4T1pwQVptWVFsZi1GaU1oRVlrY01rNGVjQXhib3VHMWVpZw?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "5aef333547a8",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "川普舉台積電赴美投資強調關稅政策，印度擬採購5000億美元美國商品-財經焦點情報站 - CMoney投資網誌",
-      "summary": "川普舉台積電赴美投資強調關稅政策，印度擬採購5000億美元美國商品-財經焦點情報站 CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUkc1OE5jSkcydlRwdE8tMjIyelFIYzJjZFJZY0pmeGJzWXV6X1FEZjRZRVpycFgwRTNYa0hyX2lUTHNzdG5mQVZxVFVSZGx6WUhNUkFoMnZHOFZxZXlWNWFxNHpqMVdSNmFXWnhIZDhVdEM5aWxpQjJTLVcxaEpkZ2Jn?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "435c34104a63",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "期中選舉慘敗後 共和黨內部對川普關稅與貿易政策裂痕加大 - 梅花新聞網",
-      "summary": "期中選舉慘敗後 共和黨內部對川普關稅與貿易政策裂痕加大 梅花新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03SEQwUC1Hel9oOF82MVl0MU85YlNpclBWRmF5ZEVGSWFlYU5nUnNfOEtiVXVqWkE4eTFPV3drZVpBQUF2MzFMS3pXM0d1ZzhGdEhzQTdXbWw?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "d6b5f171296b",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "川普新關稅最快今揭曉！專家估加徵2%至7.5% - Yahoo新聞",
-      "summary": "川普新關稅最快今揭曉！專家估加徵2%至7.5% Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQX3haWGlxWE5HTkJWZWwxeEtTUWtwLXJVWmI1dlN5aGkyV05pX2k1RUpxQXhZdWJMQnBENi02VjA0UWlHTTVtOGVKOGUtZ1Mwc2J0a0F1OWVER0NEX2FFNnkwM0NVdHA5dkh0QkJ4Q25aRld5eDB2ZWJBUzhqRjU4MExoeFFJZldJRXlwM3ZjeEZyWW8tWXQzY2tsaEd3RGFDVU9Oc0lyMnMyY3RuRFRMelYzcmlMWk9xY3k2MG1zTDVTTk5jWGNxNGRmTmlGZ3dXSlZ0Q2VpZGJJLUVCWUh1aTBTb1dkVjNSak5yQ2NSM0Y1MG4yTUJJd0dMRmpJUC1BNlZuTndWRzNOclhoU2tJcGxrQklMeDhxeHNF?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "fa3187c34275",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "川普關稅政策正讓一些企業「迴流」中國 - 紐約時報中文網 - 纽约时报中文网",
-      "summary": "川普關稅政策正讓一些企業「迴流」中國 - 紐約時報中文網 纽约时报中文网",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXozZkJtQkw5Z3ZrZm42Yi12UFFPZWF4Q3hQQ0VDZjZLcGUxZU0zUXg1SGNpTk5aN250ODgxN0FOMURoZjJ0QU1FeTNuZEpvZDJkajNjRFdCT2xDR2lfZm15bTc2UVp3SlpTNElGLTkwMjRocjRVWVdlQ003NkFhUHJUaFdRSWJ0Mmo3bi1xSkN0YWU2T1kzenJVd2JKMkE4U0YxTzFwTXo?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
     {
       "id": "18c471c44c87",
       "category": "global",
@@ -149,7 +13,7 @@
       "title": "Who benefits from tariffs, according to research - University of Chicago News",
       "summary": "Who benefits from tariffs, according to research University of Chicago News",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTDZrV0hFWWQ3eWFOdGl4WENsUV93SHNWQ3RpeE5NY2Y5ZWlWX1BFZWREY19SX20wVW9BSDRkblB3X2dIN2ctdm5VenVPSVJfb2ZvcnE1MUF6NlZIRFUxdk4tcjNnLVprUC00NExHWHVTMmdnQ0U2V29MVQ?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -166,7 +30,7 @@
       "title": "Tariff the Chinese Cargo Ship, Not the American Consignment Shop - The Heritage Foundation",
       "summary": "Tariff the Chinese Cargo Ship, Not the American Consignment Shop The Heritage Foundation",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWGxxcVp4T1JlVlNUaXZmX21fbUxlaXdUU2NpQTZyV0FOclN5NEcwekZPYlRZU0lMQ1ZMZTJiLWR0U3JmZDdoQWdzMk5NclEzRHVrVVllR2JNOEh4Q1JIREZ2aWZhZGY4dFFhUnpFM05Oc3lIV2NDV1hsamlpWWtYYzE5TGVidDRrRVBKdnlpNXpPYzdKQS1mOGZUNFJWbVMwWHkwRlU5MXg?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -183,7 +47,7 @@
       "title": "International Import Shipping: 2026 Tariff Guide - Shopify",
       "summary": "International Import Shipping: 2026 Tariff Guide Shopify",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LM1lPWnp6bHVmOXBaSXBhMTVkOVFHcEFJbE15djJLTElkQ0UyWEFodm5hU1FmeWZHU1RXR2U4eENLR0p2RDUyTVprR240ZmtwTnhHQlFVLTRfNmQ0Ym9abHFscmZta3pRaVE?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -200,7 +64,24 @@
       "title": "Live Updates: Trump Administration Tariffs, Trade Policy Changes, and Impacts on Global Supply Chains - Flexport",
       "summary": "Live Updates: Trump Administration Tariffs, Trade Policy Changes, and Impacts on Global Supply Chains Flexport",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUjMzUDdNTFA3RG1ud3k3UjlWM3pRRTVWeXZuclNqSzhSM1djLVNTNWJHT1ZqeUZMNWQ0MU45aFZnRXFBTHp4d1FTRWVxVUpiOFpqYlJwR2haTklZVkpBTXl6cjBfQnFUXzFhY0dMZUlNV2FYRzdOY0xPV3VuRlVfal8tSXVTWXlJOXB1NG0zenlRWlBRVDc0am1OdzZZZkdVQ2Uw?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "002a1ffc109c",
+      "category": "global",
+      "priority": "high",
+      "source": "Google News",
+      "title": "Tariff pressures test trade alliances - Hellenic Shipping News",
+      "summary": "Tariff pressures test trade alliances Hellenic Shipping News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFRMYW45dmJPc3RjN0VqME1UcUl5cnN1aXhXaG9IZndQemlyVVB1RHNMOTk4Z1pVT2Ntd3JkZE9Lcm5WZUg5ZVdlbWtYbmk2Q3d4QlZ4b3AwcUpwM0VwcnIyQ1F6czdiWDRZUjl3eUdGNUw1Y1doaDllOWRxamd3ZQ?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -217,41 +98,7 @@
       "title": "Molson Coors Lobbies on Tariffs, Trade, Commodities - Legis1",
       "summary": "Molson Coors Lobbies on Tariffs, Trade, Commodities Legis1",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEbWpWYTZsYzlCci1DSmE5R3YxR0RBbm0xSmY0eUFWMHJxUko3Ri1ISEMzZkRubXdxbl9zSUVRWmh2MU9uMUdVRzZ4N2xJeVdZR05XTlhvX3NoNEpqNWcxZ2dFUDFBTHAwN1JOUG9mVzRRWm5tZEE?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "18ff8f507377",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "Tariffs Aren’t Temporary: Why It’s Time to Redesign Your Supply Chain Strategy - Global Trade Magazine",
-      "summary": "Tariffs Aren’t Temporary: Why It’s Time to Redesign Your Supply Chain Strategy Global Trade Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHdoVFJvLS04S2dkV2FQeFVMMWJhekJjOUo1eUhiRDJONlNKNzk2OGg1aWw5azlqT2FuWU1tT2FFOGpsRno5c2NGYzdTbi03RTk5VTlCU3lWZllmV3FValVleGlhTGdUZGgwaXM1ODZQVnBqMGtJWlV3MGRXeUpmZFE4VmUtQXV0MVhuZ0ltRlk5aUFZbzdfQnZaelQ2Qmx1UGQtc0lwbVhqOVk?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "e0ef65344c99",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "Trump Defends Tariff Policies, Announces New Duties on 60 Trading Partners - Global Trade Magazine",
-      "summary": "Trump Defends Tariff Policies, Announces New Duties on 60 Trading Partners Global Trade Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNm8zeDI1eFhDSjktcVVwVWRoUVBvWmQ4N05ING5YeU9TODBBTnd2X2NpWEdtckN2MmJTUHZDVy0xcVJFYzlEY1lIM1BocXd2aHlTdnBPOFQ3VEk1VFQ3b0VQMmRQdlp4YnFhWmpRVEpfYnYtUkRWVzFnYXU4WEJVT0JFM1hTd2VRN1Y1R0VvNXVCaE0yLW9KVEs5TWp4TEw0VEROd0ZIcWM?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -268,7 +115,7 @@
       "title": "Tariffs in 2025: Short-run impacts on the US economy - Brookings",
       "summary": "Tariffs in 2025: Short-run impacts on the US economy Brookings",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHc1dXlvVVBqR0d0bm50aUlubWVGZ180R1p0ZWx1dGIxUzZkbFptSEwwMmkzSXZnTEs1VmNqbHY1UUVhb1FWZU91SmxyNkR0X3YwLW15WXVoREVBZnhvTjRmeWQtNmxTWkhIZC1Wc09qUGFzSnNWSkNRRFpSMURPaWJHcDBpQXJrc2x5RHU1aTE?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -285,7 +132,7 @@
       "title": "How Trump is relaunching a tariff war citing ‘forced labour’ concerns - Al Jazeera",
       "summary": "How Trump is relaunching a tariff war citing ‘forced labour’ concerns Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHpSUExhLUk3WUUzWEo2N29vckJ4ZXppTHVwMkw0RVlCMll0N0hmOXpQNTNPeENYZ2hTMFV3aERBNFM4ZVZLRlpERjVyXzY5NHVKZXdLZWxuQ0c4S0Y1ZHR1XzBmSVZkOGRRYzRXQTh1R0llejEybGNObkNWVV9tdlhibk50WEkycVFOT0hsTkE2dHdiVllWaWtqTjhHYy1xLWNqVDV5NWV4b2c10gGyAUFVX3lxTE1YSXZBVC04VUU3NVlRRjNfOVhtNlhFb3ZZcUFIUFdXVkx1bkd1MDdXV2IxOHFNamhjUTlPUk1zTU5pamdYakhWbFM0cDJCbjhseG53SFQwbTNnV3huZTZOOHJJYjYwWW9EN2FUZk9HTjQ1dk5fNGxWZXFFNGVHaVFxNEZRb3NXRHB6V2hpSEU4c3kxbm9oNDkzdWdEYnE4bmlpZkNrWDNfQXoyVFpBTlhVV1E?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -295,82 +142,14 @@
       ]
     },
     {
-      "id": "25213a722b75",
+      "id": "683d04ddbde9",
       "category": "global",
       "priority": "high",
       "source": "Google News",
-      "title": "Trump Administration Has Opened Six Section 301 Tariff Probes - Legis1",
-      "summary": "Trump Administration Has Opened Six Section 301 Tariff Probes Legis1",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3enF1bG5ERFl3UXk3VDFwZFlYZ0RGX05VaVlkV3hnZ3VRV1ZoYkM2ajR5UGNGaVpacGVOSFdhaDhEOEgzVTJkVDlHUW1aeXlaNkxQVlFJQW8tM3p3WnRseXdBdk9YWG8xY0tnVmZSenV2QjZNRW5V?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "c049f0ee4386",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "USTR Announces Proposed Tariff Rates Under Section 301 Forced Labor Investigation, Invites Public Comments - Legal 500",
-      "summary": "USTR Announces Proposed Tariff Rates Under Section 301 Forced Labor Investigation, Invites Public Comments Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRDlnRVFidUJDUTJUbHNpcERzTmMzZHN0ek9meDhoYmJKdlliR3JoVGw2azNXTVJFY3E2aklMcENiQ0Q4aXNqM2NadkU2S1pzQUZrT3VqbnhJaXhKRDY5b0FieWQ3RlUwb3F2UDVlVkRTdjVEM05QdERjMm54QXBqOFN0c25BRWc1QUowbjc2TWE0NXQ5TFR5aXBNQTVINVFTOVFHb2dCQnZxaUJiS0xkLVJrOGVfM2IwekkzVEl0WUV1MnNyTF92MDVfWU1WM21xX2J2d3MyU3Z6SnhybnFKZ1Z1OTA4RlJtNEFMRklQd0owRnY3R1FoRFppekE?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "c368dbdece20",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "No Additional Section 301 Tariffs on Mexico Yet - Sandler, Travis & Rosenberg, P.A.",
-      "summary": "No Additional Section 301 Tariffs on Mexico Yet Sandler, Travis & Rosenberg, P.A.",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHhwVU9UcmU1Ym5oRG5pZ2F6VnpsdDhyS0MwRHRNTTBMWWpPOEJkaTFQY1JmdFBKZktBVXpQcFJ6bUtJRTY0NWs3LUk4ZUVVT01sMlhNeGhJVGNuQjEzcGZsYk1mQlJJNDJQVk9lX2UtOTdWdVFCVUFoelhpcnFvYmVkd3VvV0xnWmFuMHJ0T1owNHpjcjhQQTI0VERVbnY5UFVLY3JSRG5XbUItcWpoR3kxQklwcmdnYTY4?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "4cb1003d4c79",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "USTR Announces Affirmative Section 301 Determinations and Proposes New Tariffs on 14 Trading Partners to Address Structural Excess Capacity - Wiley Rein",
-      "summary": "USTR Announces Affirmative Section 301 Determinations and Proposes New Tariffs on 14 Trading Partners to Address Structural Excess Capacity Wiley Rein",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMk5kTElfNzJrdXRxYWxJVTFIQ2xLcE5VNFB1aGZHei1NTERyVW9EY0JFZXdjbV93dU5POGNHaWpOa1RPY3IzVHZBSjFKb2hMa0kwbEYzcXNocEJFYW01bXAyZmswNDdaY3NiNzJXZUVaVHZrRUhid21BUHowU0I3TVJkTjFfNEJvMHJyVnFEMThlek13T1dMeGJBcDdrMXA0VzlxV0ZsMlNDb3BLemhVLWEzc043c3FmS2RjZkI3RnFIenpGTk9NNkpwX3l2M3RyaHFRdGxkbjdrQ014WU9Melk2c3JUVEpSNW9jeXZGVzdGWVJYWnZxT0wxNA?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "c4a6c4df5bc5",
-      "category": "global",
-      "priority": "high",
-      "source": "Google News",
-      "title": "Trump’s Newly Proposed Section 301 Tariffs Would Cost Households $130 in 2027 - Tax Foundation",
-      "summary": "Trump’s Newly Proposed Section 301 Tariffs Would Cost Households $130 in 2027 Tax Foundation",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzBPbTZWVTNtYzJmV1d2N2ZJWURtQTM3UDdrdkdkT3ZtYXpyRmxqZGdNbzdES25oLXUtQ0I4TzR5ZmVCSm5UM1gtZXJsdXdaZWZ0ZFp4dUlCUG9mazNkblFFdDNRaDZJd2cxcnplS0lDd2lramR0SkVhRzJuN0g3WkpBOA?oc=5",
-      "time": "2026-12-18",
+      "title": "US Announces Additional Section 301 Tariffs After China's Retaliatory Moves On US Products - Legal 500",
+      "summary": "US Announces Additional Section 301 Tariffs After China's Retaliatory Moves On US Products Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeVZtSHpIVXlfTWFPMHpfOHhERmRPYmNlSXJkOWo4LXRSSFczakFDUGFxbzJBNFBlVGEtN0s5VDZVSUJXZ29WWGFHejF0dmw2SVRPU210dHU3Qkl4Y190WWkxSFRIS0E4OXQ3amdfYlloeVZCcDhhZjV3MTJJQUt3VFRFdllIUmU1ejg0RjhJUWlxc0xvT0NTZFJTamp3bGx2UjV3Rklvd1BZc3dteUg0RXpBTERCZXFoMlQxMlBsbWRzM2pMLXA4V0Z5R0FHYTl2TDZ5RmhxTEUxRGpVZ3hMOHp6S3UxNE5nNHk2SFZ6dTh2UQ?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -387,7 +166,7 @@
       "title": "USTR Section 301 Investigation: Mexico Faces New Tariffs - Clark Hill",
       "summary": "USTR Section 301 Investigation: Mexico Faces New Tariffs Clark Hill",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRjlCSGVIN0RZYlRZblhXV1ZqeXlDUG5FOXp0bTlOQnF5Y1M1em5qMXNPOUxuX1ZPOVZHWllhU2ZkVkkxQThpT1RuZzYyZjItX2Z5cWlsR1JUOGZCRjl1UExRZzdfRHdhS1VzLWYzQ25kZkhMTDU1RGxqaVpmUm5EVw?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -397,14 +176,14 @@
       ]
     },
     {
-      "id": "ff36bf001688",
+      "id": "c368dbdece20",
       "category": "global",
       "priority": "high",
       "source": "Google News",
-      "title": "USTR Proposes Section 301 Tariffs on 14 Economies in Structural Excess Capacity Investigations - Global Trade & Sanctions Law",
-      "summary": "USTR Proposes Section 301 Tariffs on 14 Economies in Structural Excess Capacity Investigations Global Trade & Sanctions Law",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUjhaNGpwTFRXdmxqdTR6SnZ2WGp4VG5LUW9fQkhXU2h5MnJGQTcyMnBnN2FkWG1XcnFNR1NMbU4xNXZZeERnVk5qb054RXU4VDkzMV83RWxqUTNZMC1oX0I5TndydXBLX1RLdUktOUdyZTg5TVNZTVhLbVZtbFRvSm9NbjFDNkxGcXRtRDV5Zk1RNUJFM3RjR292anFRdUR5ZW9MdWpPSF9xZ1ljaHZIamR0LWQwNXNJeFk3ejVWcHdRNHhiTS1HRzlqbi1RLXlCSkg1Nw?oc=5",
-      "time": "2026-12-18",
+      "title": "No Additional Section 301 Tariffs on Mexico Yet - Sandler, Travis & Rosenberg, P.A.",
+      "summary": "No Additional Section 301 Tariffs on Mexico Yet Sandler, Travis & Rosenberg, P.A.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHhwVU9UcmU1Ym5oRG5pZ2F6VnpsdDhyS0MwRHRNTTBMWWpPOEJkaTFQY1JmdFBKZktBVXpQcFJ6bUtJRTY0NWs3LUk4ZUVVT01sMlhNeGhJVGNuQjEzcGZsYk1mQlJJNDJQVk9lX2UtOTdWdVFCVUFoelhpcnFvYmVkd3VvV0xnWmFuMHJ0T1owNHpjcjhQQTI0VERVbnY5UFVLY3JSRG5XbUItcWpoR3kxQklwcmdnYTY4?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -414,14 +193,14 @@
       ]
     },
     {
-      "id": "cad48d650317",
+      "id": "25213a722b75",
       "category": "global",
       "priority": "high",
       "source": "Google News",
-      "title": "USTR Proposes Section 301 Tariffs Ranging Between 15% to 35% on 14 Trading Partners - National Association of Manufacturers - NAM",
-      "summary": "USTR Proposes Section 301 Tariffs Ranging Between 15% to 35% on 14 Trading Partners National Association of Manufacturers - NAM",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdi1OQjNVSnN1b3NneFdZLTdJV0JnUTBHa2xjY3RuMHpxcDZsMWdmMjFzRGJOTlZjRUVYdVdqSHpwUnBJNHNhNkp6WE5zVU9adUhQNkgxZVl3eVhyZGZpSnJEcFRKX19KUVZQbUwwLXVFREVpYllQREpCVk8xdDFhanZqOVFRQlJraExXNzUtT09Ka3B3N2pTTEZwa0l4ajA?oc=5",
-      "time": "2026-12-18",
+      "title": "Trump Administration Has Opened Six Section 301 Tariff Probes - Legis1",
+      "summary": "Trump Administration Has Opened Six Section 301 Tariff Probes Legis1",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3enF1bG5ERFl3UXk3VDFwZFlYZ0RGX05VaVlkV3hnZ3VRV1ZoYkM2ajR5UGNGaVpacGVOSFdhaDhEOEgzVTJkVDlHUW1aeXlaNkxQVlFJQW8tM3p3WnRseXdBdk9YWG8xY0tnVmZSenV2QjZNRW5V?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -431,14 +210,14 @@
       ]
     },
     {
-      "id": "7b2a0701462a",
+      "id": "50afe61ef01b",
       "category": "global",
-      "priority": "medium",
+      "priority": "high",
       "source": "Google News",
-      "title": "What to expect in 2027 - Six trade regulations impacting European supply chains - Maersk",
-      "summary": "What to expect in 2027 - Six trade regulations impacting European supply chains Maersk",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmRHMjU1RUtpZEY4akZ3akdYd2JaQ2pxdkI1TjIwMVRmWGd2WUpQTG96azBQcWtodDk4N3BKdVdVaDhxeF85clcwYk44dTQySnNMaHRMYnFzRDhZdkxzRG12SFZqYnJrZ0ZiOVpkMEY1UVdGOEgwZGZyOXhOcl9hUlYyRGVlTk5WZWtlTllmcXBqOWl6clByUzBxQXV2MXpHc2tKMw?oc=5",
-      "time": "2026-12-18",
+      "title": "2026 Bike Industry Trade and Tariff Updates - PeopleForBikes",
+      "summary": "2026 Bike Industry Trade and Tariff Updates PeopleForBikes",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LZmh6bW1WUy12S2RJTVhUSE9aMDdQRkYtZmhhUFJSaklEaDBrdDl1eFJuand6RExvc242S3BteUFMcVlkMFRIMElzZm1WRFFEZFg1Zmx6S0NkemVWWWJSRDRmYTVZWmlKdHVTTWlvUTVPR3hhTkduOQ?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -448,14 +227,218 @@
       ]
     },
     {
-      "id": "e8e5d655d634",
+      "id": "d0cd6a9f3389",
       "category": "global",
-      "priority": "medium",
+      "priority": "high",
       "source": "Google News",
-      "title": "CBIC Notifies New Customs Warehouse Regulations to Digitise Cargo Movement, Strengthen Inventory Management and Facilitate Trade; Effective from January 1, 2027 - A2Z Taxcorp LLP",
-      "summary": "CBIC Notifies New Customs Warehouse Regulations to Digitise Cargo Movement, Strengthen Inventory Management and Facilitate Trade; Effective from January 1, 2027 A2Z Taxcorp LLP",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNd3FlWC11ZGpvU0lLamhLM3FDMlJwemU0LW43YVJ0RXdjVTdfRFFhbnJrUzFjUFlKNmtlSEVmazZIeFRXQmJJeFYtN2l5Tjdpc1VxcEs2M0hMUmRrVHJ3UFA2ekp3UTdFTWlaeTdsRm9HNmduNVVTQllEWkpPcl9SZGV2ZXhEeVBqM0w1NUlseWxXalF6dzhKVW4yczZlTzdEOVFZSU43WDFQQ0FZZUxvbURNaE9SVHo2LVNXQnpGSnJPeEc4S0ZESy10V0t4SW5XLWs4X0xHVlpMek81ZHU1Yi04UDhybk9sRVRBeDhYbnh3TTA0cWpRNDJnbTlBMGVMUWZwYjhXdzlXUUR5X0E?oc=5",
-      "time": "2026-12-18",
+      "title": "USTR Proposes Section 301 Excess Capacity Tariffs on 14 Trading Partners - Davis Wright Tremaine",
+      "summary": "USTR Proposes Section 301 Excess Capacity Tariffs on 14 Trading Partners Davis Wright Tremaine",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnEyYjlqNUlaLVJXNEpaZHNVNzFzVmNFOWhSSER4N19GNVhHMkdDY1FxOHRmcTlFUnZ0dXRUcUNSaTJnTEpsbmZ5VWc5b2ZTVkI5Yjc5cFVBV3hENGNZaEJQT1NWOGtFTnYxYUQ3R191SXhvbm9EWnkxT0J1TkNleFJKU29uZlF3YkY5bC1zWQ?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "4cb1003d4c79",
+      "category": "global",
+      "priority": "high",
+      "source": "Google News",
+      "title": "USTR Announces Affirmative Section 301 Determinations and Proposes New Tariffs on 14 Trading Partners to Address Structural Excess Capacity - Wiley Rein",
+      "summary": "USTR Announces Affirmative Section 301 Determinations and Proposes New Tariffs on 14 Trading Partners to Address Structural Excess Capacity Wiley Rein",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMk5kTElfNzJrdXRxYWxJVTFIQ2xLcE5VNFB1aGZHei1NTERyVW9EY0JFZXdjbV93dU5POGNHaWpOa1RPY3IzVHZBSjFKb2hMa0kwbEYzcXNocEJFYW01bXAyZmswNDdaY3NiNzJXZUVaVHZrRUhid21BUHowU0I3TVJkTjFfNEJvMHJyVnFEMThlek13T1dMeGJBcDdrMXA0VzlxV0ZsMlNDb3BLemhVLWEzc043c3FmS2RjZkI3RnFIenpGTk9NNkpwX3l2M3RyaHFRdGxkbjdrQ014WU9Melk2c3JUVEpSNW9jeXZGVzdGWVJYWnZxT0wxNA?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "c4a6c4df5bc5",
+      "category": "global",
+      "priority": "high",
+      "source": "Google News",
+      "title": "Trump’s Newly Proposed Section 301 Tariffs Would Cost Households $130 in 2027 - Tax Foundation",
+      "summary": "Trump’s Newly Proposed Section 301 Tariffs Would Cost Households $130 in 2027 Tax Foundation",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzBPbTZWVTNtYzJmV1d2N2ZJWURtQTM3UDdrdkdkT3ZtYXpyRmxqZGdNbzdES25oLXUtQ0I4TzR5ZmVCSm5UM1gtZXJsdXdaZWZ0ZFp4dUlCUG9mazNkblFFdDNRaDZJd2cxcnplS0lDd2lramR0SkVhRzJuN0g3WkpBOA?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "08842413bd22",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "「跨境一鎖」解鎖香港物流速度 港珠澳大橋走出「公路」經濟 - Transport and Logistics Bureau",
+      "summary": "「跨境一鎖」解鎖香港物流速度 港珠澳大橋走出「公路」經濟 Transport and Logistics Bureau",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1udmswVHI3bFZRU05OZ29JX0xjY2dRbUNGT0xUYzEyZjdOMjhkcXhTemlNMXJQOGNQWWROUi01ampPcnF5UHRPSjN0N2JvSjNwY2tNTlVxRQ?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "cb862b3d2ffe",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "「跨境一鎖」擴至閩湘解鎖香港物流速度- 要聞 - 香港文匯報",
+      "summary": "「跨境一鎖」擴至閩湘解鎖香港物流速度- 要聞 香港文匯報",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Ra0UtX1dQMlMzV1JJdTJ2eVV0Rl9BdXZBc2M4aGdXSUlfUXdIUDgzQlhZa1hldFhBTkZWa01QUExYWkJacEhlUk5Rd1pyaU1HSWpKY3RrV1FnLTBEdk1oRDRVYmhTS29PRmkyTWp2VE40NVpMay04?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "4db003c9bd5f",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "第16屆亞洲物流航運及空運會議舉行 香港海關出席與業界交流 - 星島頭條",
+      "summary": "第16屆亞洲物流航運及空運會議舉行 香港海關出席與業界交流 星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPSnNPYjJIa3p1NWJueEVPaGVNVlRsOENaTWpJY3oyTVBSdGYwbWlnd3M2YTlIcHVuMWgzLU5odzhXOElzc21tVWlwT2JtcnpfZUktYXBMNGE0MjR4X195UjhOTzRTelExOEE3Tm4ta0xCUWVpalNsdHE1NUItcWlsOTJQSXNPRW1hRzVpVUthZERMSndCcEF6cFAwY3BSeVFzUFZKNWE3aEhMRzJQdFlLUG4xM0E1Q0UxSzd5dGZqYTJHVXNqRDlGSFlUcnRJTmlocFZ4eGFvUjlrSW0yOHk5R1JvcHUwOEt3YVdUWUR3UzhCU0RldjRjRkZhQjFSbnhib1RQNUViR0tvSUN1UWJWS1ZOZld2WTVFQUVVVXBiVWN6X2NZRHZWcUlTaVZ0dGNGZkI1ZjhJV2liNjNvbUNGTVoxMEpNRVB0YVRORWpuTVZfQWdNdmdwcGV3N2hVYXFyMjZDek1Jb3ZEMFhwaFFKNS1XZjNsb3Z2UnJXMVVtT2VpdWpyX0JOV2VOMGNmRXlGTWt3ZjJKUTZlQQ?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "7d5f43723f64",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "第16屆亞洲物流航運及空運會議舉行 香港海關出席與業界交流 - singtao.ca",
+      "summary": "第16屆亞洲物流航運及空運會議舉行 香港海關出席與業界交流 singtao.ca",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdGRsT3hNRGlHbWJlcWp0aGloWDZPM0JYaEFUSG9hR1NLSU1pbVFQOGdmLUZkcFdhLXJKUno2YjBRSllJV3BWODgwZW01WnozbHFwQ1VNQlJsdEZSbVgwdmxRUTMyYjdwZXFaQnctOS10Nk9YcnVwdmtRQ3RoOF9pVFd1dFFjdnlZTW51UGdCeW5fQXZoczN1VF9GbHpYNjhKMjlWNVAyN2J4M1dNeGVBNEVDcHF6SUhteUducEhhZFR4VVNMaGFPeVV3d0N5TTJXaVRlcnRBWEZ4TFdTTFc3LUNDckE0Z01UVE9OTnZIMl9TcTlGOHowYkdaNGN6d182clRPOEdNakg4c1dURmhvVVR30gGMAUFVX3lxTE1MMEJabi10bnJzMFNDS0ZuQU41Y3B2OEVWNXVCOEk1RmhydFZuNmo5dWRtSXYwTEdpQW1ER0NGNkNyRDBCcFBJLVFaTTZobXdSS3JPSWQ5dEVCM2ZwelMwZXJSOGtMQmRadHFXeFFmS2lJdG9Gd1A2WFdveGpSRTNqbjRGQ3BIT1ZoRkI0?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "a471f2aa5841",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "海關搗本地走私集團檢市值1.4億元私煙 拘捕5人 - Now 新聞",
+      "summary": "海關搗本地走私集團檢市值1.4億元私煙 拘捕5人 Now 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wOG9idTdGQ2Zmanl5UGFQY2NpemFnSjNDbERxc3h6OGFTaGF4cnZYaVRIR1JMVnQ1Rkl4UWFFY1NWM0dXZzZGa040U0pGRmRvSUw3OV9XNVQ5WTktbzcxbUFn?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "ed7bfb3ef7f8",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "香港海關委任新一屆業界聯絡小組 攜手推動物流發展 - Singtaousa",
+      "summary": "香港海關委任新一屆業界聯絡小組 攜手推動物流發展 Singtaousa",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSEx2QzZoTF8tTjZmUXhkMTEyYmtNemw2ZnYwMjg2dHgwaFBOR2VtR1ZCcUhQZUJZaVJTcEhsNjNXUEhIZ01ObjBKZFozS1lmdDhPTmxBQ1hMRmRraFU1S1U0b0Y4TGJXNjI5YTc2QkMzZ2RQQzhOLUZzNV93N19zQkZJQ1BlNUxZenBpOGNISktTZlQ2ekE?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "e47d9967f9da",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "台灣物流商成為「審書人」：香港國安法如何改變跨境圖書供應鏈？ - BBC",
+      "summary": "台灣物流商成為「審書人」：香港國安法如何改變跨境圖書供應鏈？ BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qLS1FRVVaVkhJZWpldWlYWW05cnRoRVVrRkFiMlZCTjJDTGJ5T0pQVWZua292MkxwX09TSmlneGFJUllnM19jUy1xeDEzZVZjcnRzcVJVdmV1OWZRTnYteWhZUkdQZ9IBa0FVX3lxTE1WMXlJVGpONDBtSWhFQWhPQzZfZjJ6aEctMjh0ZVlDa3dqY1hzTUNsNF94YnRULVBXNE1wR3pKS2VJb0Y5aXVaUEpvUDItT1RhN2VRbXNWSzJPMnpNblJPb28wX2VqQ1JWOWo0?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "181ac3131158",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "國安法｜物流商台公司拒運「違法書」到港 陸委會：自3月台灣訂書每次被海關抽查 - 集誌社",
+      "summary": "國安法｜物流商台公司拒運「違法書」到港 陸委會：自3月台灣訂書每次被海關抽查 集誌社",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPc1ItUUl2MEYwa2hURk5UckNubFdBdGdTeU1IU2F6czFiMm1WaHFTNDRhVGduODBEWFZ2NF9OUUJEaEZJMjVQbzkzUHNod2ZDaXlPcXRHQnREX1pOM3pZWV83azdBSTA3c1dBQ2FVOGVGWTVxUmhHeE9JMmpWSlA2VXpGZVJTNndnVmRZMEU2ejNPcnUwNXZFdGhzbW91dzhsYXlZTVc2VDhaT2ZHellUWkdBNjk3cmFBZnE1d3pjUW8tQ1dEQnVaLVpmM3RsdE1kZVlKUGpqQWFUVGRDaEo4OVY2UUdHQ1lfU3ByeEd2RW5pcFZ2VzI3cGQ4YmdSOHR6NnpQb0RVNnZkZTk5V0JwbE0xOGJabmJRLVp0UmdLSXh6M1ZoUVFuM3BZOGdMRlZMUjBNZk1SMHNQVk96QWVoSE9IMFc4Ym5hRTkwUA?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "30de37ebdfd5",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "物流商台分部拒運「違法」書 配合國安法 不運曾受查港書店 出貨須交書單 海關：不評論 - 20260722 - 港聞 - 明報新聞網",
+      "summary": "物流商台分部拒運「違法」書 配合國安法 不運曾受查港書店 出貨須交書單 海關：不評論 - 20260722 - 港聞 明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPVlV4RWVwclAzRERna1JJeGplM2VUNy0xRUtPNTlDVnBqRTd4aVQ4OW04emozZHZySU05SEItMHdsOGtyNmZJaHBvdGxXN2cwdVN6aE9JTnlCWnNZTjk0R283UUR4eUN2aWRNbGJlOTVfQ2ZOSTNRZE42Z180RUg2ZzdFbDdvTk9GN3A1WERjXzhWN2Jqaks0VlZoZk4zMW9PRkxUQlJuZzU2UGJjTzJYcTFNVEhBSHZETmtUX3d3cUJpYWRhNC1qUmdXLWxZNWhuNFc4RTVBNkhNX2c4TmJkUDZ4R3JhT19lY2xQcFREQ0NhUm5lR1VTOWRVS2hjNGVBQ01fZEVQaWZ1dTI1aS1ZSjVSTFJoRG9YTnpXNVJ1WkY1R0tGSWZvcnNhTE9MSzFYWXRTQWJ5OVAwUE0wbWQtWFY5aklhU3JhS0VhbklzRkhTQUtnZVJJUHBFUTl0MkotNW96Z3pOMWs4RkxISXpselZjbFB0RERUSUNXTVZYd19aZXMtdVpQWF9FSkMtRHRhZXVhOGpiT0NHRFZ2T1ZKRGxZZTA3d3ZfcDllcjNNWWY5ZEhZVy1VMlZlbmJYYUZGaTBvU25ielNmekpoVDVNdFVDUDV3Q2plYzJJdWtkejF3MHk2RGctMElDX25IQlMtaWpVWFpPaUl0djVBZjNWWnpwVGFqUHRUNVZLcWRIUkg4Rzh3TXhkOXdsaGFiTkhCSW1NcHRSbW5ob054UFBNeHJibEFDSk16RGY2RDVUbmpyd1haaV9OT3JDT3FXSU1Pd3c?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "dd71652dccaf",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "海關破歷來最大宗海路販毒案 泰國抵港保溫箱藏$1.25億大麻拉3人 - 香港01",
+      "summary": "海關破歷來最大宗海路販毒案 泰國抵港保溫箱藏$1.25億大麻拉3人 香港01",
+      "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQYUVUY3NuQ3c3RGFucHVTMmhlcXctaXhKbDl1LVRQV1J5TXNCSFhlTXVMYXVuemZfSVdmZElLR1ZhTjhodUxES1pwN3R3eDRod1JsZXpNVjNCbVllWmxoczZRWWtsaDNqQ2FTVVJ5Q3AtZ0R4SS1fYURMaC1ERUlrcUJiVnI1ODZSMC1uUUdTNnB1UWxGdl8tbzNET3VhNldsYnFOYkVOUlJWLVFOTVRKdHlnOVAya0tPSkFuREZDODNucjRyZWo3X21pSC10Xy10WUFPYzhCQkFXSHl5V0thWkhnZFE3dl9lUDJBbFlMTWpSOERpQlFTVzRGYnVha292SmQzeXp6ZVpjYWk0Q3E1Y095djM3eUgzWkFOTGE0TWF6QnJla2NQRHRoTkExYkFRQ0V0SmVCbUJaMW9oeEtSaS1VMWk3RnFWRjNFak1ENzB3T2VzekF4UlhpOGVHZ29GalJLbDd2UEx4eW44b05TWHhSb0RiWElDUjE1cDAtYl9fMm1pYTAtRkhiOE9xeE1aLWV0MHVSd0wzSVpnTUFF?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -472,7 +455,7 @@
       "title": "亞洲港口壅塞影響船期 A3N航線暫停靠泊上海6週 - 航貿週刊",
       "summary": "亞洲港口壅塞影響船期 A3N航線暫停靠泊上海6週 航貿週刊",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MQVlTOVNGOXNRNWVSLU9WMHJyTzh1Y01DMXA0Tlc4SnhjS1JWZG0zSllqTGRFVWoyTHZUUVpSS254T2NyWGpzamhJTW5JMDJmdWJIdQ?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -489,7 +472,7 @@
       "title": "陳美寶：港口須加速拓高增值海運服務 - 香港文匯報",
       "summary": "陳美寶：港口須加速拓高增值海運服務 香港文匯報",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QUnF2RUg1SHdCQ2d0bkk4YVVWT25RMmZOUHF0cTBMVmk5TjVDcHJuNXJ4ZTlFQjRpTHh4Rm9kNFNCNXo4cjdWTjFoTVpjZlduSVAzVmk5cEZSSDE5NTNVSWxaRHBwNHk2V3QtUnRWV0hwRmRPZGprMG5mcTY?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -506,7 +489,7 @@
       "title": "李家超：要深化區域協作 全面提升整體供應鏈韌性 - 国务院港澳事务办公室",
       "summary": "李家超：要深化區域協作 全面提升整體供應鏈韌性 国务院港澳事务办公室",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNUkk0bFVGaWt6TFlfMUhoNGxDQWkwWVhmMHRLWWZESGpaWXhTeGVNMGsxdmEtVmw1dDIyaTFUV184NmNNLXV4VzZPTU9jdHlFNkMwVjY5bWZmSnRuRzdDYmNIa3N2WlF6ckhkWVQ5c0tianVlSlRZX3dB?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -523,92 +506,7 @@
       "title": "香港海關- 跨境一鎖計劃 - Hong Kong Customs and Excise Department",
       "summary": "香港海關- 跨境一鎖計劃 Hong Kong Customs and Excise Department",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KT1lJSl9PNVg5aTNPUTFtZlZqUWFWdzU0dmFpZ2tSVTZHdFdRX1NkV3pEQkx3R3ZsNW5UUmdRRldCck5UaHRWSzFIZ3psTFZuSkpHeVR3SEQ0X3VwOEtmUkpVb0NTOUhrZ2doQmZnMTk5Q256aWx1ZTdfM1k?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "a12227ef065d",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "鏈通APEC貨通全球：前海加速打造世界級供應鏈產業高地‌ - 香港文匯報",
-      "summary": "鏈通APEC貨通全球：前海加速打造世界級供應鏈產業高地‌ 香港文匯報",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGejVsaWNXQmpxcWxaTGRDMmhrV29LYnNCS1ZJSWNfWTJsTjVVRHc5Q2dyZEF3OW54YmI4WDlpU1hUU2F1cEc5OHhkNGNXSzIzZGRJM253UFVnQ2NYaE04TzBzc1NGSUNwZUVPcmtoLXZGTldSZUV3?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "11abfc84eca7",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "上掀式車庫門市場 2035 年預測：倉儲物流擴張推動成長 - 新聞與統計 - IndexBox",
-      "summary": "上掀式車庫門市場 2035 年預測：倉儲物流擴張推動成長 - 新聞與統計 IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzZoa2pGVXpDS1NucU40dWV0TmlILWF0em9OUUhaLVlFRDlmWENhYUxfM213RkNsRU5oSDZ1WFlvLVY4RXJ0ZVlaX1dsZ0RxVXlFU1VNcHIyOUU2cDRLdVNiS2NhcXlNcE1wMjExTFhyOGZFYS01U0xMdmpUUTJQckJiNThzOGVmOUJ6STAyQm5NQS1ybkFHemM0NWpUbGpXVHVXa2xodmJ4NW9Kbm4tcDR0RG5IN2Z6MWlQZ2VQa0p0Z2tFU0pv?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "ec2b938aaa2c",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "中菲行：AI重塑全球供應鏈帶旺台灣高價值物流| 產經 - 中央社 CNA",
-      "summary": "中菲行：AI重塑全球供應鏈帶旺台灣高價值物流| 產經 中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WOGNESE43Yk5sWHZYRTV0bUVCdXdncHpiZkV0QUVXUXlvLVB3aVNETVhPVGVJWVc2ZFlIdHVJVkFqUzVUYmVSa1JkMUFtWUJqb2NBTE8ySmNRNnY3LXc?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "c693dd8f7b23",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "供應鏈重組推升東協物流需求 昱台聚焦越南、馬來西亞與印尼布局 - ETtoday財經雲",
-      "summary": "供應鏈重組推升東協物流需求 昱台聚焦越南、馬來西亞與印尼布局 ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xWEIwbFlaeW9yWW9ObkNjaGlvYmQxLTN4SGFFUm01MEdxTGxxQlBndHBsRGZqVHFDcjlmeFdDU0JObjh4eU44QVBDTVFhcy1WdWfSAVBBVV95cUxNVWc3NWlmRUdxRlNVM1FLN0tac1dpR2ttVm1hRWtWU3FIQmNrTHhDXzMyZEFZOEh2Wk1BQUxZdlRrN1VwWXM5SlVCaWFzcmlzRw?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "daf69eb2f790",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "藥品第三方物流轉型升級 技術創新與供應鏈韌性成關鍵 - GeneOnline",
-      "summary": "藥品第三方物流轉型升級 技術創新與供應鏈韌性成關鍵 GeneOnline",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPRm9jNHk0dUtEaThpS0l4ZHFBenI1SklPVy1zWnkyVVpoWk1qRlFRMnJQYU9uVzgzOXpkNjk1ZzB2SDRYeGNqR3R2NWhXY3R6LVV6UG9lWHRmajhNZXZNeVFRN0RkYlV1Mm8tV0s0RWczR1M2SXNUdUhMV21QRTBJSVJxMFllR2JZYkpoWWh0VUdlTTlWM0ltTk1VZDV3WFV6WWh2WjBWY1hoYklQdU1DNWdxbzg1dTJaamZZTmJXc0s3bkYzRzVYckZlVnJjTnd3cVRLeVhMbVgtZk5BYlpUNFBaWTdwUV8zV2dVYTg1NEZ0UHZHeGVGX2t4Y2RPckpfNnVjRkVmR2NRQnhsaGctSmN3Y1phU1ZEbnNuRlR1a1l3bHlZVHRXeGhUam54S0laNjBEQnc1YkhhaGl3OGJWVFVhWUU5V2M?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -625,7 +523,7 @@
       "title": "李產麟：跨境電商物流需要一套“數字神經系統” - 觀點網",
       "summary": "李產麟：跨境電商物流需要一套“數字神經系統” 觀點網",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NS0hPeWpnMFMyOHVVR0EwUFQ2bUtxMDlvN0Vna1lCVVZuVFR3dDBhZmg3UkRRYjU4d2VWeFVzaEF6d2NoSjJSMUcyYTJ1S0VfeDBxang4Nml3Z25ZZUdlWXhB?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -642,7 +540,7 @@
       "title": "美國跨境電商物流變局：直郵成本上升，海外倉成新出路 - 香港經濟日報HKET",
       "summary": "美國跨境電商物流變局：直郵成本上升，海外倉成新出路 香港經濟日報HKET",
       "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPeHlBc3VHVTFIaFlYTFFiZGJqanRBQmZSbEFDWllCOVF1S2lqX3E5WjViQW5XcTNGNFg2VGhWNVIwTFplMEFCRUE1ZUM4ZVBRcUw0NGJBNndSbUsxVW5KYkpCTDJ6LTdLVDU5cVhidXlYV3JhY3lKT2w5VGpyWktqX1lyWVhsSDE2VVZSMVZFa1B3UnRuckF5aDkxclNGUGxCSWoyUUp2dXlLVnNfTDJmamY3VUxZVzFRczhOSHhoOEltVzhrc2tYaXh3LUlEV0U3RjRjZElUZUdTanh1VUpnZ1M5WUY3SUY3dndfZ2RXcVIxbEQ2X2syMkZsT0o3UXdlOUNrX2tTT29fZHNTcEE3WmJhb3JybGY4MUExY3dOeEstbVp0dUNScFpRNDN4LUJIQ1lVdHlGUjRxZld2UzVnT3VJN1dPR0tSS2ZBQXZZRXpWLTVoeEZkRTZiMlRscDlXYnpTcm9IZnp4VHZLU2ZhbjlWeXBOdU5nRkZObA?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -652,14 +550,31 @@
       ]
     },
     {
-      "id": "66d43348ed4c",
+      "id": "350493ef0db9",
       "category": "global",
       "priority": "low",
       "source": "Google News",
-      "title": "TAHUHU青衣物流中心開幕 香港首個6S標準無縫冷鏈設施 - 信報網站",
-      "summary": "TAHUHU青衣物流中心開幕 香港首個6S標準無縫冷鏈設施 信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMUpwTXk4OGhrZkY3TEw1YWN1VnRKLWxPY0lzUldRWENJdjBMa2hZaHFyeFZlNTlnNHBCTFRtR3hJQ2w2NXhQRFU4Tm5KTjBDSDVnSDc1bVo2dXAtU1ZhZmVlQWtVYmhMTmI0QktJbHFjSFVObE16WUQ2Rno3dTBVZDRWbnVTZDJxTmtDUjdMNlVEQnpOdVNkelpmN1l4MFctTzZlMEtNOEVuUkxzRHdpOWdFOEJlRkNySEh3YTRuM3BtZHVRcUpKT2NVd0FVdTF1M09uYW1BU1hpZGJrRGZKMzNRUTdzRkc1eWhwd19NNGhLRElzSmZUTGdZeUF1MlpMdFp2TFhueU96alBqZTM0aHhLUFh2N013TGNtcXdXR0dWeFNIUk9fbkdOYWgxYUVXS3Jsd3FDTlhoZWR3dmtsZndTa3BmX3dzUnBpZi1JNU91SDVmZTJwbnNadVJWZw?oc=5",
-      "time": "2026-12-18",
+      "title": "歐美取消小額免稅衝擊跨境電商 聯邦快遞析物流變革與應對策略 - PChome Online 新聞",
+      "summary": "歐美取消小額免稅衝擊跨境電商 聯邦快遞析物流變革與應對策略 PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSS1FOWFfWUE3OWoyLWE1aldieUI2dVBDVzBNUjVYM0c4WmlvQUp5LU9UWkppMV9RbFJiSllBNXVvTXFGWUFETkdpWTdJYUdqMWVONTZsQjRoVURlUkdiMjN0UmNiRVNmTmFsRGczSVJ0TWtsd1QwNUdUWTdfUHA0dlBQaFdEejNPcWI3WA?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "b445c2780864",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "北美跨境物流Uniuni驚傳停擺 年終節慶高峰暫停全美收件 - LIFE 生活網",
+      "summary": "北美跨境物流Uniuni驚傳停擺 年終節慶高峰暫停全美收件 LIFE 生活網",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOOUJMcWxnWW9mNnlndEwwQlVCRURlNkExTnpNZUtWRVF1OTMxUTVtdHdWQzhYT2d0ZDJUb1Z1UlBUTnNINVBoN1NRanRQZTk0d1NvbEZKbnh1Nms1b2I2bUJsSDBPeGxNVzBmN1p3ZVV0cHdsd0FXRUtKMVFFaU8tRG5tdE5KVzdZM1BMU29IQkVjMUQwamdJM3puUUlkeWNOcl9PNTY4ZTdOTkZFdWw2S3d1bVc3ZDdGTEdkSXVmR2doOHhRdXFTVV9mM2RIWFdyR29BcGt1Z1FpeHZrMnZnMHl4cDYyQUlqb2UwOU1RbnZZcDRXQTFmaE5PNFN4MEMxTG1wR20zaVcwUmFxT3ZoMzFhcDR2eFpYaUpQZ1R5b0x4QU5rcVg2SnhuUWpFSnFnOUZnVy04Uk54dm9NS3d0MlVaTDVQNzlVRV9EWllZRTVNODhvd056Vg?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -676,7 +591,24 @@
       "title": "依託「小三通」物流打造兩岸電商集散中心福建壯大跨境電商台胞網購增三成- 中國 - 大公文匯網",
       "summary": "依託「小三通」物流打造兩岸電商集散中心福建壯大跨境電商台胞網購增三成- 中國 大公文匯網",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tRlhxRlA3cjBPaGhmMFJsRTZrakxTb2J5UUxPODVSMlNERE5fWWtPQTJUR1M2dUw0Z2g1R2JTbWp4RnRDRlVRUXc2dktqd2hNUlNxd3dudEt1MkJhN0pIcVJnb0JVUGwtamJMZ2xlblAtSTNG?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "66d43348ed4c",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "TAHUHU青衣物流中心開幕 香港首個6S標準無縫冷鏈設施 - 信報網站",
+      "summary": "TAHUHU青衣物流中心開幕 香港首個6S標準無縫冷鏈設施 信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMUpwTXk4OGhrZkY3TEw1YWN1VnRKLWxPY0lzUldRWENJdjBMa2hZaHFyeFZlNTlnNHBCTFRtR3hJQ2w2NXhQRFU4Tm5KTjBDSDVnSDc1bVo2dXAtU1ZhZmVlQWtVYmhMTmI0QktJbHFjSFVObE16WUQ2Rno3dTBVZDRWbnVTZDJxTmtDUjdMNlVEQnpOdVNkelpmN1l4MFctTzZlMEtNOEVuUkxzRHdpOWdFOEJlRkNySEh3YTRuM3BtZHVRcUpKT2NVd0FVdTF1M09uYW1BU1hpZGJrRGZKMzNRUTdzRkc1eWhwd19NNGhLRElzSmZUTGdZeUF1MlpMdFp2TFhueU96alBqZTM0aHhLUFh2N013TGNtcXdXR0dWeFNIUk9fbkdOYWgxYUVXS3Jsd3FDTlhoZWR3dmtsZndTa3BmX3dzUnBpZi1JNU91SDVmZTJwbnNadVJWZw?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -693,92 +625,7 @@
       "title": "每日雜誌‧人物誌｜投身物流科技初創 挑戰不可能任務 高學亨籲業界做國際貿易「局內人」 - singtao.ca",
       "summary": "每日雜誌‧人物誌｜投身物流科技初創 挑戰不可能任務 高學亨籲業界做國際貿易「局內人」 singtao.ca",
       "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxOZHlJdUFOTHozejhxZWE4SFNyYzZjWnplNkRETnhCUkY2QzhTaGJMbWFfYldJS01xNkp0ZThyaVU5b2g5bXVYYUFyRm8yWVVQbjRseU45Q19FQXAxb21HMzdnZVozbTJ2cm5wUVlvU3FhNG8xdmJrUDdTRzNMcUc0X0N3V083M21KYTFXcU1qRFB1M3lnajhuYWV1c0RTeEFNMjRDNlVuS0ZqX2VsN3A2cWNQZUFkbzBvSTUwQ256WFMtRThwU2RjWnc2bkktOHdvVW05TFRCNFBtOHZYU0ZOOGR0T1pNOGUzeFp0UUszZTlsRU5vWElwaFhPWjV1RlZSMGxWaXpuQUsxMnl4OHAyLVg5eTNiUFRGeTlDRnJHYkZyVzdTOHlSbHFmQ1hwOHBwUVRuQ2VzbV9wVkd2cVRSWjJmZC0ydFBRZWZza21VX0lleHpCRFQ4Sy1XdWVZT2VGbGpGN0gzeEV5bEN1R3QydTc5S2lnSGVIU0VIU0xQeFdaeVFEU24wa0RudW9Gb081aHVUS2VCeWU5TTBueFpwRGZqbG83My1Kek1OVGc5YVNrcUstQlRBbk5uZ1RBUkVselR2UWtGa1M2MS1BNDBaN3RSV29XdDRNaHZaMDVSLWdhUlVCWHdrc1VqNmxUNDE1a1ctMEtLNzVVM2tVbEFBOGtaQVdpaDdFQlpsY2xDWEdZZmE4aHg1VjF4bTR3djlfcmtKSUxrejR6QzJwOVBwRC1RMlFsSWJ0TUlRS2hVd9IBigFBVV95cUxOMU1ic0pXNWl4QlV5VzhqQmtxbDNXVHllYjRZMklqYl9hLXpaUW5DcUZKMGZBT2NQTkpfUF8zUHJDZzNzODBhQjhybXkzX2pCTENHSUg3N0JnWEEwVGM1M3FVTFM0ZExrQ2RMdUp0c2JncHhsWVN5aDJYZWI2QWFleGJBbTdvRlF6UlE?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "83f805ed6bff",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "【即時新聞】Global-E Online(GLBE)斥資逾五千萬英鎊收購英國物流商，擴張歐洲跨境電商版圖 - CMoney投資網誌",
-      "summary": "【即時新聞】Global-E Online(GLBE)斥資逾五千萬英鎊收購英國物流商，擴張歐洲跨境電商版圖 CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb3FwWE5XQjU5bG5UczBYT2NYOGp5TWJkTWk4MnZqNllWd2hPTmZKQ3F4TlBpc014ZksySWkzeDkwRjRIa2FEX3BEaC1XZU5LUHpjZ0hJZDR3Mld2d2tjTWxpbEJJcE5DMUlfQ3l2YXE2MFRJU3A4YWFzUEhtQlZOQjVMUDcxQWFPMVczR2NjS2I?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "9fa96a58c7a5",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "跨境電商轉向中東非洲 香港成出海物流金融樞紐 - 堅料網",
-      "summary": "跨境電商轉向中東非洲 香港成出海物流金融樞紐 堅料網",
-      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNazhCemVlNmVWbHRnTUlPNkpEMHppSDM5TUVJanBuZTFGMlFVM2ZNellydFYxeVdvQWtHS1hpaDF5dHpnWTQ1MkNLZWpPaUZQTkFKRUxtRlgwaWVJOXUtX291Vzl0Z19QdlJKSEFYX0F5QVN5ZWZHWEVXbGY4UjhWX3lFTVJVcmZ5WUFCZEZhSmpMMXhXM2dZQkh2ZkJERnpJWnJaSjZFcUNWVkF0WkI1V1lIRm8wZnZfVkljaE5rNTdJNDg1azlTQ09EMi1sWXBJV3lqQjF1bjlzS2FDQWlJWmtzcjNwX0NGNEQ1cFBmYkVYeG5SRlphblg3cFdwMzhFcXdmbWp4WTNMLVRZRnplQWJXd2F6NnFsTkFWU3ZsUDFseU1icFBQNnNvU2JsS1R4UWFHQTdUdGlHNF9DVmNySkZKTFhzOXM4MDk3NTBqQmdDZ3VWUS1BYlhuLXhENURRS3hEcHdjTmczcndaSV9r?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "16315b4c1ecf",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "全球氦氣拉警報！ 中國突宣布暫停出口 半導體供應鏈恐受衝擊 - 東森電視",
-      "summary": "全球氦氣拉警報！ 中國突宣布暫停出口 半導體供應鏈恐受衝擊 東森電視",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WMjNLcXo1MkZ4c29Idm4zZ3pHLW84Rm0yR291cF80ZnIydWNRYXFqakhjMEloU0xqN2twQ2RWRm5fVmJrdkwzS2dwcUFlZUF4bEk0Q2c2WGQwUQ?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "f08c402832be",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "【中美貿易戰】中國海關總署發表公告：允許美國大米輸華 - 香港01",
-      "summary": "【中美貿易戰】中國海關總署發表公告：允許美國大米輸華 香港01",
-      "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNN0c5OGxOTVJzQnVob2FQNXNPdjlMNFVmbDd3Q0FFa1lyaFo2QVBWbTBxNDNWalNuMmJ6LWJBdGtqUmZGc19felZkWi12TmdPRndTSmRaTWlNTTZuRlNxS3o0NGE1S0RqaVIyZ1hFUW5vbTJBZm9XZHp2MWRRdHJGNW80MjJEV0lRZXhaUnBuamRFck1VWkE2bldZaW9ibkRSTVdxdDlDVklxVXFzbUc4RXVyMkkzSlhOUWlNU0txeTRhU0YzZi03VVFEVjhwdFlQRUF1a1V6Y05XMnBvdWNiSW1meVJydnRIVlVvUV95LVJxUmVNdDdlUFJqOEJuZy1vWlNweTdXbmxxMDZHSkt0WndMLXVXeFlsZW82ZURuYldmbkRSR2NDUk80d0xuSHg4Y3FxRk05MEJ0Z3lMcVl2VFE3YXBySllSRmtkdnFYTlZFQUt5NVVRTXZ6eFJUa0pySWFhekVZcnBxVl9wekdRSFRibjNGRmpLNHp6V3pmWFBoTmdRLWYzdUNB?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "31561edaf196",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "中國商務部、海關總署連發4公告 涉超硬材料、稀土、鋰電池等出口管制 - RFI",
-      "summary": "中國商務部、海關總署連發4公告 涉超硬材料、稀土、鋰電池等出口管制 RFI",
-      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNZWRycmQ5bmw2R2VkZWVkNWFVRU95TXpPRFlBTjhNVG92dGktbXNyMDF0eGlPRWx4dTJiRzZwZG5uTDlxU0pxWVdQaGNQX0RidldWdXZYWXNIV3NXYmNTdlI0djY5bWdEUWRDUG5XWEhieHNzTGJxcVBURmVVdGdIdkxpQWhwczdYQ0JqeDJnZnlCbFpSWWZRR2E3c0ZYSVo1Y0hJUExHMi1rcFRhMUt3c1RtZ2RxeFNPblVKZU9nV2h3cnVSTXpNNzRkaE0tbzhPZm9wMEFpcU5fT3N3VTJHQjFwZXFZQldfVTRRY0NHODc0NFIzUzk4ZjhVNzhBZWFHYkRqMU40ekhXUC1QUUVXR1JaZDZtMlhMR2hldjBIYmxxR1dUSFN0ZXY3ZG1JVEZ1cjJLN3oyeV9KLUduZG82TlRiZmN4c2gwNDd1dmwxOXNKUE1SRml6bjVjLTJPWGRfY1lZbUtXTnlzRmFRRC1HLVFFa1llMnFORkRmU0w0bTFjRXhiS3ZWYUlCUkkxVTVndzNCUUxvX0JwbmdVNmJjOVJFLWlLMkJKZjZxblpkQ2VFbVZNOFE?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -795,7 +642,7 @@
       "title": "AI infrastructure is reshaping U.S. freight and customs ops - MarketScale",
       "summary": "AI infrastructure is reshaping U.S. freight and customs ops MarketScale",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQWU1cy1rSnJfSUFzcHZiMnNXaHYtbExIbHVIckdwM21fNUM3elpNelFkMkNqSkdtWHFnOFJneWtuVUJYcTZqR3Iwb0dTVHU0X2R1aTRtZzJkT2ZiaEh6cVhJSVRRQ1RJREV6VmhRa1BlNVpIVTdDUWtfVlpvU0JKRTlBbXpFV21pZ3RxRlIxbDg2d2dMYk5GVXBsc2k4WHFsMWw0ZGxEU0hRdHpxZ25BZEdNUm9pTkxjMkpOejJTazdHSXJrUFZPT1c3b0FxSHJHVjhJQ0Z5N0M2ZllwNlJOa2t1ZDVDdHNWX0VERmQzMUtLbTEzcm81QmF5V0tOOExKZXlZ?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -805,48 +652,14 @@
       ]
     },
     {
-      "id": "fbe3918ac991",
+      "id": "5ab1bcc25e7b",
       "category": "global",
       "priority": "low",
       "source": "Google News",
-      "title": "Port operational updates from around the world (25 Nov - 1 Dec 2026) - Kuehne+Nagel",
-      "summary": "Port operational updates from around the world (25 Nov - 1 Dec 2026) Kuehne+Nagel",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPank4U0QtNnpxeUkzeTRZWFU2ODJYMzF1OFlZajl0Ymk5c09QQXhKUXFxdnhUMTNYV2ZDWGdFcldyR3lDSGxaMGNDMlZMYVNBbGdGUndtQUZ5a0hibHNQNmZxZTJORkFubEx1Si0tOXBtV2g3VnVMWW5wR0d1cmFXN3dDQUlfaHZpSkNR?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "f31ecd317d4d",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "LA and Long Beach Port Strike Averted With Tentative Deal - Flexport",
-      "summary": "LA and Long Beach Port Strike Averted With Tentative Deal Flexport",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXJQTjVWZUp2YXcyNGFobDFQbFQtMTREZ2ZWeUVfa2w1UEJ5Ri0xbWZwdktwU2t6TWxTMFhnZ2pPS2FZM3hnSHQ0ZGR1ZlY4c01CMklWcmVxZllHR3p1NV9ycE9JOW8yWUs1Uk5ONEJRdXhBVzhkeHNlM1U5XzhjbWFfWFQ2dHlVR3dkRjQzRG1Gd3ZyOGhDek04RQ?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "116a0b51e937",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "German dockworkers weigh strike action amid port congestion - Journal of Commerce",
-      "summary": "German dockworkers weigh strike action amid port congestion Journal of Commerce",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWJiSkk5dWREZ2RsU1NZekJoLThQNmhpR29kZTdhX1hJbGhENVZhWVpKRXp0WE14eF9Ub1BiaVR2TnNPaTJQd1RrUmhZcUVJaU5GUTRHVGQ0dzFCMmtKb2s0al9PUTRHTzBGWG5YeDlQcE90ZjBHanM4YkZrWExFSDVlM3A5bFJmR0Fmc0tMLTZuZWtVOVhad01nSQ?oc=5",
-      "time": "2026-12-18",
+      "title": "Middle East conflict hits shipping, oil prices and other international trade stories to know this month - World Economic Forum",
+      "summary": "Middle East conflict hits shipping, oil prices and other international trade stories to know this month World Economic Forum",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOak9zZU1EUXdXMjRCT0RtZDRCa3RCV2JwRzNrTVZIaGd3bENuVFZJcEt0dUVuNk1VQzA2YWNXYVgzRU5fZ3RmLVRaNGRoMzdNWnBJQjc0OF9jcnRIcl9CYXFmZjd0NncxMXB3d0V4QTRSOVlueml1YmoyQzVSeXhqZlFqVzRVVmlnbEhvREwzWGRwUnZJQzJQdWlaTklobFhHQ2VyZWVpbWxudnNR?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -863,7 +676,7 @@
       "title": "Port operational updates from around the world (18 Nov - 24 Nov 2026) - Kuehne+Nagel",
       "summary": "Port operational updates from around the world (18 Nov - 24 Nov 2026) Kuehne+Nagel",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmNUMFY5S1JhenR3MTljNHFya3Z4TDAzQUFab2NxOW5ra1JDT1VEdzB0SEFVUElkVDIxMjZheVRvcTVXNXhXbTBJZVFvdjRhaFNCVVVqUFNhVnVTUXZoRzlWSnFGZEZ1S3M2WWxDVS0xOEFlVGZXZkdhbGNuSTZzdHBOOUJkcEZyRThn?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -873,14 +686,48 @@
       ]
     },
     {
-      "id": "7542bb96a036",
+      "id": "116a0b51e937",
       "category": "global",
       "priority": "low",
       "source": "Google News",
-      "title": "News German port strikes averted, but low Rhine still delaying barge cargo - The Loadstar",
-      "summary": "News German port strikes averted, but low Rhine still delaying barge cargo The Loadstar",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGZMenhRZ2IycVZqc1ZFU19QMThYUHRfZzQtMDJKTkd5bzR6Y2FNOTVVR1Y2MWtWVlVlUTQtS196YVZhRERxOXpYNmpRbXRMQ0pvUFNBd1hQc3hXdDh5dy1qWG8zVXJkOVR5azNQMG1yRHA0WkM0SmRiYnhtbDZqdWlLWjkyWF8xSkpvZF9mZVpiZm0wX19VVg?oc=5",
-      "time": "2026-12-18",
+      "title": "German dockworkers weigh strike action amid port congestion - Journal of Commerce",
+      "summary": "German dockworkers weigh strike action amid port congestion Journal of Commerce",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWJiSkk5dWREZ2RsU1NZekJoLThQNmhpR29kZTdhX1hJbGhENVZhWVpKRXp0WE14eF9Ub1BiaVR2TnNPaTJQd1RrUmhZcUVJaU5GUTRHVGQ0dzFCMmtKb2s0al9PUTRHTzBGWG5YeDlQcE90ZjBHanM4YkZrWExFSDVlM3A5bFJmR0Fmc0tMLTZuZWtVOVhad01nSQ?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "06a60463107b",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "News LA/LB port complex braces for potential strike as labour contract expires - The Loadstar",
+      "summary": "News LA/LB port complex braces for potential strike as labour contract expires The Loadstar",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaWhyX2FDc0lYdjQzazJBdzk3RG1EdnNwSTZZcDJiR1A0c1Jrb3dwMnlMbE5ZOUJZU3Z5Uzdpd3ljN0VvbGlFNEoyYnc4dmxYd2MxZ2RpLVVmX3Z4T0lDYmRVV1MyMkVjbUFXQzZmOE1NdEh0STNrcGxpcURPN1Blakw4aGdFaVdzVzdUS041bTVVTXc0OHE2ZEdRWVFnSms?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "f31ecd317d4d",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "LA and Long Beach Port Strike Averted With Tentative Deal - Flexport",
+      "summary": "LA and Long Beach Port Strike Averted With Tentative Deal Flexport",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXJQTjVWZUp2YXcyNGFobDFQbFQtMTREZ2ZWeUVfa2w1UEJ5Ri0xbWZwdktwU2t6TWxTMFhnZ2pPS2FZM3hnSHQ0ZGR1ZlY4c01CMklWcmVxZllHR3p1NV9ycE9JOW8yWUs1Uk5ONEJRdXhBVzhkeHNlM1U5XzhjbWFfWFQ2dHlVR3dkRjQzRG1Gd3ZyOGhDek04RQ?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -897,7 +744,7 @@
       "title": "Strike Threat Looms at Ports of Los Angeles and Long Beach as Labor Talks Stall - gCaptain",
       "summary": "Strike Threat Looms at Ports of Los Angeles and Long Beach as Labor Talks Stall gCaptain",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOXzN2NGJhd21CSWRLdDdfTGVReGU5eEVtY3pOZk9jYm5qbzRmYnpsU3UzeXRyUkUzRlN1UzEzdXhxYWdPWF9lV0F6bmZvUFNpN3Y0NmJrSXk0cXo0YmgtYmFXbEpreEdQQkE5TGNiWmszVnJZaDRYWEMxWXhiVF9HSkpzRVhBYTEzbHdITE50X1o5R2trQTdHeVVMOVc2RFM2S25R?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -914,7 +761,7 @@
       "title": "Strike wave threatens to deepen northern European port congestion - Splash247",
       "summary": "Strike wave threatens to deepen northern European port congestion Splash247",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTDJTWVpNN1JHZHFycEhTLXRMZW5WZmJOU0ZhVXRsX3FBZl9RWUszRjgyZ0MtTnhENFd0cTBEOG5kc1FQdDVNTXBYUkNRN3lJTXZrTi1PLXNGZ3h4VWN1YXU2M1B1QURVWEtqZnl6aWxNSksweVlYdmlON2o4a2czb05nSjBBZ3VnOGJITG9tQXdldw?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -931,7 +778,24 @@
       "title": "Northern Europe Ports Brace for Labor Strikes This Week - The Maritime Executive",
       "summary": "Northern Europe Ports Brace for Labor Strikes This Week The Maritime Executive",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzVING94eC1GaGtiNnV3bmp0YU1kdVdVbV91VHU0QTBBNkxPSVFQeWJvOWV3bl9COFFkMHozVllXT3FxQzRHLUdlbjNaZFVzRjg5Q3JqZ3I3Q01oRl9sSjNudGxQcU9wVzV2RkJ3UkVidHZIc1JHajlaSW5KdzFuNVJMSW83Yk5PRUV6ekhfT0U2VTV3RDFVbmdn?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "8a34ed47341e",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "Port operational updates from around the world (16... - Kuehne+Nagel",
+      "summary": "Port operational updates from around the world (16... Kuehne+Nagel",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbG5KNVlHUzdXS0p3MGNpZmhfWUdka3hlUVMySmFZd1FpRm1qSjBVc2V3Z0ZacGdKM3VobnNnMUdRMGstZFozUGFXMExIY2IzWVRyenNVLU9ibHFaNjAzWDhsdXpXTXVPWWduWnZjTzliTHVoZ1JSQlJoWjd1N1IyUmF0Wjg4SDNFaDBJ?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -948,7 +812,7 @@
       "title": "News Last-ditch bid to prevent threatened strike at San Pedro Bay ports - The Loadstar",
       "summary": "News Last-ditch bid to prevent threatened strike at San Pedro Bay ports The Loadstar",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa3BIdGVCdTN3b25xVnEwakRRV3h1dkJqVUtyS0Z6M01qeVByN29BSFNhSnJhRTlhX0JvY1FUb24xTHRsa0wxcVgteE5KLWo5UlpYT0szU2lLZ3c5dUtLdHdXVHA4WUpOMmpIT0VXSUxSRkJ1enJ4SG9vazBIZW1RV0VLTnk3QkV2dHN4ZE1ZY0FMUUoxclE?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -965,7 +829,7 @@
       "title": "Port strikes hit Europe as schedule reliability drops to single digits - Journal of Commerce",
       "summary": "Port strikes hit Europe as schedule reliability drops to single digits Journal of Commerce",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa0prNVduaW9zQkFNTTlOWXVacURpMHNaVjdfMXBKbzRVMWsyaHhMMjJ1eWxxaUU1OGZtOVphNWV0dmJkaHM1LUNuYjFlczBHZy1Mc3ZZM2hVZ1VKSmkwUHZEWjNPdGRZRlpuRV9NanFmNW1Ia090ZkpmdkttV0taYlpQekdHZVVsZ3pFTkR0NlRkTGZtSDdyOFBzUm9TeVdnRVBqdjFDOE9rZw?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -975,14 +839,14 @@
       ]
     },
     {
-      "id": "951e381397a5",
+      "id": "b4e6f026b0f4",
       "category": "global",
       "priority": "low",
       "source": "Google News",
-      "title": "Global air cargo demand rises 4.4 percent as fuel costs push up freight rates - Air Cargo Week",
-      "summary": "Global air cargo demand rises 4.4 percent as fuel costs push up freight rates Air Cargo Week",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5RWpXWi1XNndzZi1lZGQyclZ6VTd0VzJydm1kc09MbEU4SGVvLUhwV2pLV1pXMFJickVpVlhUQzVIaUhYM1NQUVBmb2hyMmhidW1WZ3EtRUdhRWZJaVl3eU52RlZaRWFfeWE3QQ?oc=5",
-      "time": "2026-12-18",
+      "title": "Supply Chain IT Resilience: How Small Businesses Stay Running - Kenosha.com",
+      "summary": "Supply Chain IT Resilience: How Small Businesses Stay Running Kenosha.com",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFVQM2I5ZHV6cDRQRC0tbWJNb0ZaYU9GQlNNc0c0dlUxVkhBUWQ1aHo4RDhhX0ZTN0c2Uk9TMzBMU0xtMzk0NG9lUVo0WU5HWVA2ODRMbnhxeHlzejFocmlmVTUwVzh0S1lULXZ4STlkZlJSVkxidGV2b190a2xVYw?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -992,150 +856,14 @@
       ]
     },
     {
-      "id": "1f005321cd54",
+      "id": "a6c7d57da8c2",
       "category": "global",
       "priority": "low",
       "source": "Google News",
-      "title": "Rates still on the rise despite declining jet fuel prices - Air Cargo News",
-      "summary": "Rates still on the rise despite declining jet fuel prices Air Cargo News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb2tRQ0t5bmlDWHM5TGhBOHBXeWNuRjZPTFlNeU5uMlUtSURsQkxtSzJTNVlWYnFSZzNUM2t2cXpRdWFkOU03elpfclNrMVhINzZQS0N6NVJDX1RxNTA1d0d4UHVGcW15SXpaSGMxbHpqdktta1ZrTHVvN0NHUlVkbDNkWW01VGRHaTMzcmtyRGo3eHVUZi13ak55TWJldlNvR0E?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "9a3baaa7feb9",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "Air cargo spot rates spike 32% YoY in November - Supply Chain Dive",
-      "summary": "Air cargo spot rates spike 32% YoY in November Supply Chain Dive",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkZQLWhDLVdqNnhfQlNJdlU5RU16VnFuTzdNN3RKQVhZV2VrRHBvRU5jaDVlSDh6cDgwRXFkZTg1V0JvRE5ScFRKZF9tR2N5N0VTaWdkeWZJX1RYRFVoUWY5bElXaWhhVFlxb3FRcFgzMWw2aUd5Y2FRZzRCNEFfc2tfNFp0dVloNzZBOXdZZ21HR0s0?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "11b37d2084d2",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "News Return to ocean services, post Suez, a threat to air cargo - The Loadstar",
-      "summary": "News Return to ocean services, post Suez, a threat to air cargo The Loadstar",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVpqcHJhMVkzN0JPclJ0OXlkendDbFYzVktUdnNaY0JHVE9GWlVRdG9CZkUyMVlTODc3X0ZYRlAxY0x4cnFtZVJSR0tXYWN6a0ZWZnNXVVV2UXRKUXFMZDZrMnczN3V1TVpjRmJsdFVXV21zbTQ4SzJyd2ZRQjZpV0tkdFVkX3pi?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "eaf2a61d3ba7",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "Air freight rates spike as peak season, AI demand tighten capacity - Journal of Commerce",
-      "summary": "Air freight rates spike as peak season, AI demand tighten capacity Journal of Commerce",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemg1cHBBdkdaN09UVUVrb1VQS09Oel9SVWx4SFVGQkRBTG5UTFdfaVNDMElIX0tPa1pGNDNVald1UHdpN2VXTFItNmdOZHlEQ1pKMXRDRFhUZjZFTDBxbkRYZXlMa0I0aTlUaFY3dzJ5VVV3M2VTX2JwM1h6d0hCS25aUi01VFR2ODlTOHZRVnZMa2hmcEd0RTg0WURHX2lfRlVj?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "3327ff41c0c2",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "WorldACD reports November air freight rate surge - The STAT Trade Times",
-      "summary": "WorldACD reports November air freight rate surge The STAT Trade Times",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0FMVS1SaXZSYkRzbFVlTnFlNzZaV0ZvOTh1YnFuWGdqZlFHOXJHczBubk1SV1FCY1BqbW85YUd5Zzd5U0lTOEwzN21IWlVyVUR4WFNTV2tNVG10THFiU1VSVE5VLXVSWmNHU1Z2WndfVDZKWVNBczIzMzM0TU0zUlR2WkhzQVVMNjk5TjhNTnoxU1ctSThfN9IBngFBVV95cUxQZmd2Q3A3blcwajVKNkU4aVdKenVOeTJRb2x4S2dXUm5ZQnJKTnNvbUZQVlFzN2w4djRIeW85bDFUejZNSEY2U1h6aVZ3Z294VkxUT3E4ZnZSZ3dZY1lTQjZFMWF6dnp0U3RDM2ZZQ1hrNm5BOWhiTC01RTYwRDlMVlZiQWhEWFFYRHRza1dsdno3NjR5TVFnXzVrTWg4dw?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "74245fbce869",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "Air Cargo Is No Longer the Expensive Alternative It Once Was - Breakbulk.News",
-      "summary": "Air Cargo Is No Longer the Expensive Alternative It Once Was Breakbulk.News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQi03SElUTWM4UkJSM2QwNUI0OEJKdmxIRVdPQlhSdFItTU1YZXlab0hsQjI2bXdhRWxKd2dVVHE5dndmaGVXTUFRVTROa2RxX01EdVJST0UwR3VUVjBOc3B2RTlxa0NLN2lzcTNnRFQ3TG5yNzRsU19EWWJiRUF5ME9Ka2ZZdTFqNmw5Ug?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "d3eebdded39f",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "China to US ocean freight rates flat ahead of pre-Lunar New Year demand - thesalemnewsonline",
-      "summary": "China to US ocean freight rates flat ahead of pre-Lunar New Year demand thesalemnewsonline",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPME1nQlNWVUlHSDVJRDRoZ2VQY2QtRXliMDhFTTBVLXdzbi1mVkdMTVFMcWV2VkYzX25OUm15NHFCMUQzeThUVkFPWEY3d2ptWUFjM1RMTzRnVktmTkV0MWZ5ZTQ3LTRGb3V2ZlRXV2ZQWG5EZ3RvMm9Kak9uclhseV9ETGEyN0I1NnQwb0FmSVNxVElHRnNQRG90NGl2a0F5VHhhRVN6dk10V2xvOU45MVlFRQ?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "76a56c675e8a",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "TAC Index Weekly Air Cargo Bulletin 14.DECEMBER.2026 - Smartkarma",
-      "summary": "TAC Index Weekly Air Cargo Bulletin 14.DECEMBER.2026 Smartkarma",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzg1WjlaajlWWVlNRzRRTlRLYXJ2UHBPcnVydHNmT1BJeDlxTjVwWG4xeUJoR0dSZVMyUks5UC1Jb2RMY2UtQ3NNZXU2UkNYcUNFcjFzX2xrX1o0cXpuTUgyMGN5WTIySFdSSEhoTWNqeW1aQWVmdXdReDE2R0pfZ3d6elg2Sk1lMVM2ak5BS1FkOXdTZFhBZkN6azNTYnVhRUhQVTBoUHhmUnRFS004ZUhuS0VGZndzWUJn?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "10582cba9258",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "Why Air Cargo Rates Rose in 2026 and What Comes Next - FreightWaves",
-      "summary": "Why Air Cargo Rates Rose in 2026 and What Comes Next FreightWaves",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0JhRVYxN05JSEVMTXpZdExGWXlweU91Sl91VUpoVy1IVzNsaEo0SEdDdDhVOUt0dE1CMEFRZXdJVFM0aWYxY2xLN0hsdnN4YjlIMVpycEZlVEdaS2RxelpxdkIwR1IxY1lRWVQtNW9rZnNudURFNUt3eDBDSVR5UHo1UzdGamhVNDlwTm9PZw?oc=5",
-      "time": "2026-12-18",
+      "title": "Why do supply chains need to (re)design for polycrisis, not disruption? - Supply Chain Management Review",
+      "summary": "Why do supply chains need to (re)design for polycrisis, not disruption? Supply Chain Management Review",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkNZal84SFgzcDg0b2haeHRFVWNpUW1ycVVWME9NaTZOc3ZPRlQ5SExHZHRDVkRZVEljNVljeWV6ZjFVUnJydjZWeHVXZDRIbS1FNExqRE12cEQtd2h0TDBJWlI5SUs5TGZvdGt1VlVyU2FMQlQxLUJaZ3ZBVVFEVmUyVQ?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -1152,7 +880,7 @@
       "title": "Disruption is the new supply chain normal - National Retail Federation | NRF",
       "summary": "Disruption is the new supply chain normal National Retail Federation | NRF",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8teDgwYzFvaVRSTzVsbnMzZm9QSGdiZnVZeEVjSWtOSWQza1EzRE80Mk96c2lyOHp4UXRjT1dSamRJUW1xUmRnQzItWXNTemdxc3BFV0VTX2NVTWZHOG9yeXd1MFpfamZCNzB3a0ZlUQ?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -1162,31 +890,14 @@
       ]
     },
     {
-      "id": "080e85c975f3",
+      "id": "bc764c74ec28",
       "category": "global",
       "priority": "low",
       "source": "Google News",
-      "title": "First Shift: Trade, chip capacity and carrier disruptions - Supply Chain Management Review",
-      "summary": "First Shift: Trade, chip capacity and carrier disruptions Supply Chain Management Review",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ3RhSXVwWFZWZ1g1d0w0ZjZub0h1Um1pWk5qOWUweVVObkktYk1LUHhVR1NkbjdBUURySWdCeEtOdkVyczhFT1h3dUM1MkdWeGhlb28xLU1rX28tTjBBb3J4cE0wVmhPR0xndTZ1TFR4MHJSQmlITG9JNGNCb3JiVFRBTXRtOHd0RnJ0Sw?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
-      "tags": [
-        "海关动态"
-      ]
-    },
-    {
-      "id": "e7a3f09afd51",
-      "category": "global",
-      "priority": "low",
-      "source": "Google News",
-      "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains. - Supply Chain Dive",
-      "summary": "High visibility. Minimal disruption. New pilot shows promise for supply chains. Supply Chain Dive",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRFR6Q0F2OUhURnV2ZUNCVWdUNzhLX3ZKVnpCQjlpRzRta01ZYTR0X3V5MHBZTndSOEcxcFo2aExVbW5lSW4wUEVQc0JiV2VEWVJSWkM1LVpEVC1NWGRNVHRWY2lzcWFmR3h6bS1OQm5CMlhGUkJEY3pPNHh5TUotS3h5cW1OTnR0eE9JcFVHa0hQVWdBY1NJc09IaDUtME84akFDOHl5WWNQLVQzOVB1M1pJbndidzRkZGdB?oc=5",
-      "time": "2026-12-18",
+      "title": "CSG - Update On 2026 Guidance Following Supply Chain Disruption - TradingView",
+      "summary": "CSG - Update On 2026 Guidance Following Supply Chain Disruption TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU19ONWZmS0dfMXFMdUhBdmtrbE9TQlBkSl9lTjhRTmNhcC1IOHVQaU4zZlN6TkdFNEZULWV5NUxHLUs0eUlrOEZPSG92cFJiY2VjUjRTYVg4MkttbVY2Q0VTUTJLcG1oRjJoM1hkV29OdE83SzJRNFpqZWdjb0VZN3lUajFnSFZTaWZ0cm9Ob3NGSldYc0t3R1ZINlE1T2RVN1pNcC11UnhPTzZvRjVzdmQyMnVxUU85NExYSmRMem5VbGZqODdXenA4Zw?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -1203,7 +914,58 @@
       "title": "Infographic: Supply Chain Disruptions Stay Above 2022 Levels - Statista",
       "summary": "Infographic: Supply Chain Disruptions Stay Above 2022 Levels Statista",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY0xpRmI1b1hTa2NBMERMWUVXd1Npd3Rrd24yOTJoYmx6VWVCUzUtQmlFQ0tQWHMtN3E3SVhYT0JlSW5mTHNuWDkxZ1RoeHVZemJPLTRMcVAtM3JfelFjNGN6YkJFZGRPb1E0WktGRFVodnFfV2hBVmVVOExQSDMycmZYckVDclNYUE5GU21RQU9McW9lelE?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "e2d0559bbeae",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "Update on 2026 guidance following supply chain disruption - Czechoslovak Group (CSG)",
+      "summary": "Update on 2026 guidance following supply chain disruption Czechoslovak Group (CSG)",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnVlbUtqUHB0VlVEd05zTV9XdGVvTUd3Uy0xRW41TEVlR2w1eDl4ZHJORzZuUVltOXNwVHkyYjJ0X3doU3djREFLMDFENkU1SGgtYlQzUDk4aFB2aWU3TUNhUTJNVEw5SXYyU2dJdUlLV21DdDl6RV9ZZ0Y0bE9mOVUtX2RYaG54?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "6e76f17eeced",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "Supply chain disruption remains standout threat to consumer and retail growth as CEOs sharpen AI execution - KPMG International",
+      "summary": "Supply chain disruption remains standout threat to consumer and retail growth as CEOs sharpen AI execution KPMG International",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0RzN3M1bndXZXRxeXRaVzlfVFpXbU9rNWxLWXF3MTVHS3M1dVZWeUpBQlZPY09Xai1TVWNxU3ZRUkt1RjAtX3B0aFBGUlZFemhDMDFaeFQtMVl0YkZzT3A1eUZ5RFFhdzVlZnMzc2tnOXVGUGJxd0tPalJWU294MWl2T2hsbmFRa1U0TmlPaUV0Yjg1MnBCc2JHSzdMMDU4WG5CUWpacVdscF9jblN0X0ZUQ09uRXEzUmdaUThwMDRNSW5VZzlmN1liTmhIQ28?oc=5",
+      "time": "2026-12-19",
+      "region": "global",
+      "icon": "🌐",
+      "srcClass": "src-news",
+      "catClass": "cat-news-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "56e183c036af",
+      "category": "global",
+      "priority": "low",
+      "source": "Google News",
+      "title": "Why supply chain leaders should learn to stand back and 'see the wave' - World Economic Forum",
+      "summary": "Why supply chain leaders should learn to stand back and 'see the wave' World Economic Forum",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSjFQaTRzNXkySTNJZENQOHJLZWpza0xlVlZxNTVGNmtEUk5ZVVpiWTVGWk1EOUNEaW1EQ1ZCanVLRGExZTM1Yl9uTmdlZVIySjVWeUl4bTFnM3RZM0dqMjVjWHlMWWx3d0hERmpveG5WbEplc3VNdlBQYThaUFREYWhWMmNRVnNjZDdsVk9jNUZFOWVuTTJDTm0zb2R4MHE5?oc=5",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -1220,7 +982,7 @@
       "title": "Woolworths Group (ASX:WOW) Faces National Supply Chain Disruptions After Cyberattacks - Yahoo Finance",
       "summary": "Woolworths Group (ASX:WOW) Faces National Supply Chain Disruptions After Cyberattacks Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSFI5c2dsbFVXaDdPSWxjSG15Ykw5TVNjaTZGRTFoX0VjTXlxdDd4cktBeF9HN2xDS2swZjlOOUJsUm9UZnBlMnY4MmVWWXdoQnFkamd4MGMyRG9abmJqd24wbXNBeDUySDRnbVZnZFJOSHRKcVhONEVKY050Zm9aUER5QjJPYzN0OXlFS04za1ZnbnpXLW1pNkVjTQ?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -1237,7 +999,7 @@
       "title": "Cardinal Health Uses AI and More Than 500 Robots to Head Off Supply Chain Disruptions - Distribution Strategy Group",
       "summary": "Cardinal Health Uses AI and More Than 500 Robots to Head Off Supply Chain Disruptions Distribution Strategy Group",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTFNsRzRFQWdhVWxNc2syVUVQYmhUTXd6dXdTM3htcFVFaXNadGNmS2FkVFdLa01pYlVZUU45VWw2T0E4bEIzVm5reDNzNEhBWHlNRF9ITGJkOTBxMDRuM3VmMjRFTDBHM3JaZzdMSG9GeFoxdjFyWVhTci00T1kySWJZRVU3NGdCWWZUaEtaY2hRSmZ0cWtqcldfYjk5Ym1qajNvNlY5cS1DV3ZaSmpoNGExX3ZHN3JsX1hscFZHTkNiTDA1ZEE?oc=5",
-      "time": "2026-12-18",
+      "time": "2026-12-19",
       "region": "global",
       "icon": "🌐",
       "srcClass": "src-news",
@@ -1247,120 +1009,358 @@
       ]
     },
     {
-      "id": "d6f909e5df13",
-      "category": "global",
+      "id": "81bdaf8eb6f2",
+      "category": "hongkong",
       "priority": "low",
-      "source": "Google News",
-      "title": "What the Middle East teaches us about supply chain resilience - DHL",
-      "summary": "What the Middle East teaches us about supply chain resilience DHL",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbUxUdzktNDJqbHoxNnZaYlU5UVhTUjI1R2dCbmhKTWx0bXBDOUhOQzdCWXRIWHFvWDdYMjNfQ3BSbXBRZ0c4SHA3RWxJRWNZRE80emJMaXBlQnh3X2hNZS01c2lTdmI2aER1TFotbXY1RV80TVl0SHdWenRYQlVFU2wxeUk2MmtPTG9TNDJROU5FSHVpY1BsRlRJNDhPbnk2UTJB?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關偵破兩宗利用內河船走私約一百七十萬元貨物案件（附圖）",
+      "summary": "香港海關偵破兩宗利用內河船走私約一百七十萬元貨物案件（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5845.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
       "tags": [
         "海关动态"
       ]
     },
     {
-      "id": "d0a31fcdb89e",
-      "category": "global",
+      "id": "9097c1f2ee87",
+      "category": "hongkong",
       "priority": "low",
-      "source": "Google News",
-      "title": "Americans May Be Facing a New Paradigm: Will we have a Civil War in 2027? and How Should Global Supply Chain Managers Evaluate and Prepare? - Global Trade Magazine",
-      "summary": "Americans May Be Facing a New Paradigm: Will we have a Civil War in 2027? and How Should Global Supply Chain Managers Evaluate and Prepare? Global Trade Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd1BDWFQzenZjdENqU1VKMjZVdGFRWTczNTlkb2p6Tzhla29DZGpnMkVoRVNad1ktN3RPQnEzQVgtTDh3RjgyUGx3VUQ1VlpCZTF5VkNyRWpaVjFYZ0dNOHptdjk4Tk8ySk1jOUNsN3h2Z19DWkRKWnVWOFMxUlViSEI4bFhTSWVLU25DR0RCZzk3T0kwLUcwd0hqQlBIVHAxaWJ0NUNRTnF6TjVHeWthVGdQR2ZJM1Q1NlpTTnRhVjFnb0RJY0c2WkFSTFNvd196NVNFdkFFNTRHQUpucEZhVmpGNXhMcFFYbXVSdk1weTZzTzlwRTBCVTd1Zy0?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關提醒市民停用三款不安全具備無線充電功能的外置充電器（附圖）",
+      "summary": "香港海關提醒市民停用三款不安全具備無線充電功能的外置充電器（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5846.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
       "tags": [
         "海关动态"
       ]
     },
     {
-      "id": "248c3c119055",
-      "category": "global",
+      "id": "682c41de94da",
+      "category": "hongkong",
       "priority": "low",
-      "source": "Google News",
-      "title": "Innovation review: Maintaining supply chain resilience - Aerospace Manufacturing magazine",
-      "summary": "Innovation review: Maintaining supply chain resilience Aerospace Manufacturing magazine",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWpHT1AzWTlNRnMtZjJnR3pvSzNZbGpfTU5zV1owSXBSUXFGVVl6NXpBQmFJZTBGMW9JMGpQbjdybWdocURDX2tRRjlIaU1WZnpJdzJ3VDNkbU9UOS01ZDE0UXEyNFVMVExQcmhjWFdBZDVpT29GYmdEYjZaOUtnMTJCNTc?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關在啟德世運道「簡約公屋」進行跨部門反私煙宣傳活動（附圖）",
+      "summary": "香港海關在啟德世運道「簡約公屋」進行跨部門反私煙宣傳活動（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5844.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
       "tags": [
         "海关动态"
       ]
     },
     {
-      "id": "e74b62b07fe7",
-      "category": "global",
+      "id": "f8ce50e1df75",
+      "category": "hongkong",
       "priority": "low",
-      "source": "Google News",
-      "title": "93% of SMBs Hit by Shipping Disruptions - Supply & Demand Chain Executive",
-      "summary": "93% of SMBs Hit by Shipping Disruptions Supply & Demand Chain Executive",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONTB0LXJnaWZmYnAwdEs3UWQ5UjF0SF90amRkVVZ1R216OGNGZ2JJTFVjWVBTSlRmRVZsZnFpUXhocjlnWWhoMmdZNHR4U0d1YTljeHUtRF9FVXZMQ1k3eUVad0t3S3dhcWZScUJqRHRfVjM5cWZqUVV4bExuOHRSQkRxRGI0dFc2T2xrOGp3b0ZXVWgtRlJ3NjBZc2I1anlpaDJZQjFTY25raHhC?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關、國家海關總署緝私局及澳洲邊境執法局聯合行動瓦解跨國私煙走私集團並檢獲約一億支私煙（附圖）",
+      "summary": "香港海關、國家海關總署緝私局及澳洲邊境執法局聯合行動瓦解跨國私煙走私集團並檢獲約一億支私煙（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5843.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
       "tags": [
         "海关动态"
       ]
     },
     {
-      "id": "c5cbb86022fc",
-      "category": "global",
+      "id": "c6abee5d049f",
+      "category": "hongkong",
       "priority": "low",
-      "source": "Google News",
-      "title": "CBP Announces Flexibility for Importer Rule as Brokers Sue to Slow It - Sandler, Travis & Rosenberg, P.A.",
-      "summary": "CBP Announces Flexibility for Importer Rule as Brokers Sue to Slow It Sandler, Travis & Rosenberg, P.A.",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1M2aTlJMl9EalVURFZNZFIteHdaSW51U0tOcEE5S1NRYmF0S2RoN0c0TFNpbndza3E3MFdSXzJ3bVFHYm16ak5JdWd5VW9Cbm9Pa0prZjZnWnhQcFpNQWxmNG9OaThWWUxyQ2I3bjZMd1VpcVNFX1Q5c1p3U0tJSFl0ZFp6MFBkbG9tc3FHVUJrZ0ZJVGF6Rm1lU0ZYYnJXVW1ncTBma2RtVjl0dl80VjhvRkJWVEFhSEo2VmQ1Y0YzSnFLNnhjalAzQ2ZfYWZmVUlLZ2U1MlA?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關於機場檢獲約一百四十萬元懷疑大麻花（附圖）",
+      "summary": "香港海關於機場檢獲約一百四十萬元懷疑大麻花（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5842.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
       "tags": [
         "海关动态"
       ]
     },
     {
-      "id": "86fa79186978",
-      "category": "global",
+      "id": "6bb085b3dedc",
+      "category": "hongkong",
       "priority": "low",
-      "source": "Google News",
-      "title": "What to expect in 2027 – What trends and legislation will influence customs? - Maersk",
-      "summary": "What to expect in 2027 – What trends and legislation will influence customs? Maersk",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3E0OEFLMGRNaENScnQxX19kejZValM4aklRRTRHQXp5M201N2RiMi0wQjR2bFRfZUFJeGNHejhqQUU3OWlwOFktZWxFa08tU2NoVEQ1XzRnZTZIUnBZV2hGWHZSN1NuaUlPMU5RRTgtbWUzNC1aQUNRcmhxYnllM2hoSDd2VXM2NXQ1eXFRZnA3OTBEVktPbHdObjNRLUE?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關偵破非B類註冊貴金屬及寶石交易商進行指明現金交易的案件",
+      "summary": "香港海關偵破非B類註冊貴金屬及寶石交易商進行指明現金交易的案件",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5841.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
       "tags": [
         "海关动态"
       ]
     },
     {
-      "id": "13da714e2a99",
-      "category": "global",
+      "id": "57474fd208f3",
+      "category": "hongkong",
       "priority": "low",
-      "source": "Google News",
-      "title": "New Customs Rule Takes Effect January 5: Small Businesses Face Tight Deadline and New Import Compliance Requirements - Small Business & Entrepreneurship Council",
-      "summary": "New Customs Rule Takes Effect January 5: Small Businesses Face Tight Deadline and New Import Compliance Requirements Small Business & Entrepreneurship Council",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVW1BekF4dE1YZXNUQnpXeGx6M3BHaEFYYjE0V2xDTENwb0xtOC10NjBTQ3VuSU9YNm9rZElsc2NjTUlQYjNYTlo1WFhqQkF5ZjFJU0F1MVFTVGlXV3FHTUpCeGFfckpXci1tSXdpcmpuTXNGZ0dnR2Ryd1BfUTdjNDFadFRfc2Z6RkgzMnRTdjhvckE2S3YxNWJ3UWpDZW1fNGxZTmlpMDVyeVYwckFVZWItdjFGYlFmeG1CSC1lS1FDcC1ieXREdEdnenRHVE1GWThVMC1NR2lKaEdQcVlJYmlOWm0?oc=5",
-      "time": "2026-12-18",
-      "region": "global",
-      "icon": "🌐",
-      "srcClass": "src-news",
-      "catClass": "cat-news-bg",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關於機場偵破一宗入境旅客販毒案件（附圖）",
+      "summary": "香港海關於機場偵破一宗入境旅客販毒案件（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5840.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "ebbb60728109",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關偵破懷疑非法進口動物案件（附圖）",
+      "summary": "香港海關偵破懷疑非法進口動物案件（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5837.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "fbcc7c1c5e18",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關檢獲懷疑受管制屬瀕危物種的活龜（附圖）",
+      "summary": "香港海關檢獲懷疑受管制屬瀕危物種的活龜（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5836.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "2cb7464a442b",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關於機場偵破兩宗入境旅客販毒案件（附圖）",
+      "summary": "香港海關於機場偵破兩宗入境旅客販毒案件（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5834.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "13f51d08e107",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關及內地執法部門聯合行動偵破兩宗海路走私案件並檢獲約一千三百萬元私煙和未完稅汽油（附圖）",
+      "summary": "香港海關及內地執法部門聯合行動偵破兩宗海路走私案件並檢獲約一千三百萬元私煙和未完稅汽油（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5833.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "2047095fce46",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關偵破懷疑非法進口活蜜袋鼯（附圖）",
+      "summary": "香港海關偵破懷疑非法進口活蜜袋鼯（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5824.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "28c7adb5ec11",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關及內地執法部門聯合行動偵破一宗海路走私案件並檢獲約四百一十萬元私煙（附圖）",
+      "summary": "香港海關及內地執法部門聯合行動偵破一宗海路走私案件並檢獲約四百一十萬元私煙（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5828.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "993f624f33e6",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關於機場偵破兩宗入境旅客販毒案件（附圖）",
+      "summary": "香港海關於機場偵破兩宗入境旅客販毒案件（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5827.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "90ee99111023",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關打擊藥店不良營商手法",
+      "summary": "香港海關打擊藥店不良營商手法",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "bd5c84e4d857",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關檢獲懷疑受管制屬瀕危物種的活龜（附圖）",
+      "summary": "香港海關檢獲懷疑受管制屬瀕危物種的活龜（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5821.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "94efa6b7b9ab",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關在珠寶展宣傳貴金屬及寶石交易商監管制度（附圖）",
+      "summary": "香港海關在珠寶展宣傳貴金屬及寶石交易商監管制度（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5820.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "3ef1880cbe66",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關偵破兩宗毒品案件並檢獲五千五百萬元懷疑毒品（附圖）",
+      "summary": "香港海關偵破兩宗毒品案件並檢獲五千五百萬元懷疑毒品（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5825.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "393de34b5790",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關提醒市民留意四款不安全摺枱（附圖）",
+      "summary": "香港海關提醒市民留意四款不安全摺枱（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5822.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "6554b438c4a0",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "港澳海關舉行年會維持多元化業務合作（附圖）",
+      "summary": "港澳海關舉行年會維持多元化業務合作（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5819.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
+      "tags": [
+        "海关动态"
+      ]
+    },
+    {
+      "id": "a8e5a253acad",
+      "category": "hongkong",
+      "priority": "low",
+      "source": "香港海關 新聞公報",
+      "title": "香港海關於機場偵破四宗旅客販毒案件（附圖）",
+      "summary": "香港海關於機場偵破四宗旅客販毒案件（附圖）",
+      "link": "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5818.html",
+      "time": "2026-12-19",
+      "region": "hongkong",
+      "icon": "🇭🇰",
+      "srcClass": "src-hk",
+      "catClass": "cat-hk-bg",
       "tags": [
         "海关动态"
       ]
